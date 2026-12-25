@@ -14,5 +14,7 @@ authors:
     given-names: Sayed
     orcid: "https://orcid.org/0000-0001-6302-4016"
 date-released: 2026-12-25
+url: "https://alkamelgis.github.io/Sudan_Regional_Crisis/"
+repository-code: "https://github.com/ALKAMELGIS/Sudan_Regional_Crisis"
 license: MIT
 keywords: [Sudan, Khartoum, forced displacement, armed conflict, irrigated cropland, Landsat 8, remote sensing, flow map]

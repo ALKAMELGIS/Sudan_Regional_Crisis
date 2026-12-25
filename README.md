@@ -1,5 +1,7 @@
 # Sudan: war, people and land
 
+**Live site:** https://alkamelgis.github.io/Sudan_Regional_Crisis/
+
 **People displaced from Khartoum State and the land they left, 2013–2026**
 Mohamed A. Alkamel, Ahmed M. A. Ali, Afrah I. A. Ahmed, Sayed Himatt
 
@@ -8,12 +10,12 @@ War displaced **3.77 million** people from Khartoum State. By October 2026 **1,4
 | Page | What it is |
 |---|---|
 | [`/`](index.html) | Landing page |
-| [`/story/`](story/) | A guided story in fourteen steps |
-| [`/web/`](web/) | Interactive map: displacement and return flows by date, monthly vegetation, moisture, water, temperature and rain, night light, winter cropland, 200 checked points |
+| [`/story/`](story/) | A guided story in fifteen steps |
+| [`/web/`](web/) | Interactive map: displacement and return between all 18 states (27 October 2026), flows from and to Khartoum by date, monthly vegetation, moisture, water, temperature and rain, night light, winter cropland, 200 checked points |
 | [`/data/`](data/) | Tables and layers to download |
 | [`/paper/`](paper/) | Summary, answers, key figures, citation |
 
-Every page is in English and Arabic (`?lang=ar`), in a dark and a light theme (`?theme=light`), and works on a phone.
+Every page is in English and Arabic (`?lang=ar`), in a light and a dark theme (`?theme=dark`), and is laid out for phone, tablet and desktop.
 
 ## Run locally
 ```
@@ -27,7 +29,7 @@ The site is static: plain JavaScript and Canvas, no build step and no external l
 - `scripts/build_site_data.py` rebuilds `data/app.json`, `data/dtm_flows.json` and the rasters: `cd analysis && python3 ../scripts/build_site_data.py`
 
 ## Limits
-Numbers of displaced people are field estimates of the IOM and count people inside Sudan only. Flow lines show direction, not routes. The effects of fighting, displacement and shortages cannot be separated. There is no field validation: the 200 check points were read on Sentinel-2 images by an AI model (Claude, Anthropic). The manuscript is in preparation and not peer reviewed. Boundaries do not imply any opinion on their legal status.
+Numbers of displaced people are field estimates of the IOM and count people inside Sudan only. Flow lines show direction, not routes. IOM records the state of origin, not the locality, so lines start at the centre of a state. The effects of fighting, displacement and shortages cannot be separated. There is no field validation: the 200 check points were read on Sentinel-2 images by an AI model (Claude, Anthropic). The manuscript is in preparation and not peer reviewed. Boundaries do not imply any opinion on their legal status.
 
 ## Sources
 IOM Displacement Tracking Matrix (https://dtm.iom.int/sudan); USGS Landsat 8; Copernicus Sentinel-2; CHIRPS v3.0; NASA Black Marble VNP46A2; Earth Observation Group; ESA WorldCover 2021; geoBoundaries; Natural Earth. Fonts: Source Serif 4, Source Sans 3, IBM Plex Sans Arabic, Noto Naskh Arabic (SIL OFL 1.1). The flow lines follow the idea of [Leaflet.Canvas-Flowmap-Layer](https://github.com/jwasilgeo/Leaflet.Canvas-Flowmap-Layer); the code here is independent.

@@ -1,0 +1,1583 @@
+flow,from_state,to_state,to_locality,people
+displaced,Gezira,Gezira,Al Hasahisa,40
+displaced,Blue Nile,Gezira,Al Hasahisa,10
+displaced,East Darfur,Gezira,Al Hasahisa,115
+displaced,Khartoum,Gezira,Al Hasahisa,3225
+displaced,North Darfur,Gezira,Al Hasahisa,570
+displaced,North Kordofan,Gezira,Al Hasahisa,2345
+displaced,West Kordofan,Gezira,Al Hasahisa,335
+returned,Gezira,Gezira,Al Hasahisa,14366
+returned,Blue Nile,Gezira,Al Hasahisa,2268
+returned,Gedaref,Gezira,Al Hasahisa,40825
+returned,Kassala,Gezira,Al Hasahisa,13487
+returned,North Kordofan,Gezira,Al Hasahisa,28
+returned,Northern,Gezira,Al Hasahisa,2771
+returned,Red Sea,Gezira,Al Hasahisa,1669
+returned,River Nile,Gezira,Al Hasahisa,8235
+returned,Sennar,Gezira,Al Hasahisa,10277
+returned,White Nile,Gezira,Al Hasahisa,6415
+returned,Abroad,Gezira,Al Hasahisa,32939
+displaced,Khartoum,Gezira,Al Kamlin,2470
+displaced,North Darfur,Gezira,Al Kamlin,160
+displaced,North Kordofan,Gezira,Al Kamlin,195
+displaced,South Darfur,Gezira,Al Kamlin,55
+displaced,South Kordofan,Gezira,Al Kamlin,110
+displaced,West Darfur,Gezira,Al Kamlin,20
+displaced,West Kordofan,Gezira,Al Kamlin,65
+returned,Gezira,Gezira,Al Kamlin,14018
+returned,Blue Nile,Gezira,Al Kamlin,2060
+returned,Gedaref,Gezira,Al Kamlin,37530
+returned,Kassala,Gezira,Al Kamlin,13446
+returned,North Kordofan,Gezira,Al Kamlin,33
+returned,Northern,Gezira,Al Kamlin,2449
+returned,Red Sea,Gezira,Al Kamlin,100
+returned,River Nile,Gezira,Al Kamlin,9328
+returned,Sennar,Gezira,Al Kamlin,9317
+returned,White Nile,Gezira,Al Kamlin,5815
+returned,Abroad,Gezira,Al Kamlin,11429
+displaced,Gezira,Gezira,Al Manaqil,10
+displaced,Central Darfur,Gezira,Al Manaqil,55
+displaced,East Darfur,Gezira,Al Manaqil,60
+displaced,Khartoum,Gezira,Al Manaqil,2640
+displaced,North Darfur,Gezira,Al Manaqil,2390
+displaced,North Kordofan,Gezira,Al Manaqil,1625
+displaced,Sennar,Gezira,Al Manaqil,5
+displaced,South Darfur,Gezira,Al Manaqil,525
+displaced,South Kordofan,Gezira,Al Manaqil,350
+displaced,West Darfur,Gezira,Al Manaqil,95
+displaced,West Kordofan,Gezira,Al Manaqil,670
+displaced,White Nile,Gezira,Al Manaqil,5
+returned,Gezira,Gezira,Al Manaqil,988
+returned,Blue Nile,Gezira,Al Manaqil,162
+returned,Gedaref,Gezira,Al Manaqil,2793
+returned,Kassala,Gezira,Al Manaqil,926
+returned,Northern,Gezira,Al Manaqil,183
+returned,Red Sea,Gezira,Al Manaqil,333
+returned,River Nile,Gezira,Al Manaqil,335
+returned,Sennar,Gezira,Al Manaqil,708
+returned,White Nile,Gezira,Al Manaqil,399
+returned,Abroad,Gezira,Al Manaqil,2918
+displaced,Gezira,Gezira,Al Qurashi,20
+displaced,Blue Nile,Gezira,Al Qurashi,145
+displaced,East Darfur,Gezira,Al Qurashi,10
+displaced,Khartoum,Gezira,Al Qurashi,3935
+displaced,North Darfur,Gezira,Al Qurashi,340
+displaced,North Kordofan,Gezira,Al Qurashi,600
+displaced,South Darfur,Gezira,Al Qurashi,140
+displaced,South Kordofan,Gezira,Al Qurashi,425
+displaced,West Kordofan,Gezira,Al Qurashi,740
+displaced,White Nile,Gezira,Al Qurashi,115
+returned,Gezira,Gezira,Al Qurashi,2075
+returned,Blue Nile,Gezira,Al Qurashi,7
+returned,Gedaref,Gezira,Al Qurashi,130
+returned,Kassala,Gezira,Al Qurashi,43
+returned,North Kordofan,Gezira,Al Qurashi,2
+returned,Northern,Gezira,Al Qurashi,146
+returned,River Nile,Gezira,Al Qurashi,30
+returned,Sennar,Gezira,Al Qurashi,32
+returned,White Nile,Gezira,Al Qurashi,195
+displaced,East Darfur,Gezira,Janub Al Jazirah,10
+displaced,Khartoum,Gezira,Janub Al Jazirah,700
+displaced,North Darfur,Gezira,Janub Al Jazirah,155
+displaced,North Kordofan,Gezira,Janub Al Jazirah,305
+displaced,Sennar,Gezira,Janub Al Jazirah,5
+displaced,South Darfur,Gezira,Janub Al Jazirah,80
+displaced,South Kordofan,Gezira,Janub Al Jazirah,470
+displaced,West Darfur,Gezira,Janub Al Jazirah,10
+displaced,West Kordofan,Gezira,Janub Al Jazirah,185
+returned,Gezira,Gezira,Janub Al Jazirah,17004
+returned,Blue Nile,Gezira,Janub Al Jazirah,2719
+returned,Gedaref,Gezira,Janub Al Jazirah,48084
+returned,Kassala,Gezira,Janub Al Jazirah,15913
+returned,North Kordofan,Gezira,Janub Al Jazirah,20
+returned,Northern,Gezira,Janub Al Jazirah,3080
+returned,Red Sea,Gezira,Janub Al Jazirah,2871
+returned,River Nile,Gezira,Janub Al Jazirah,8602
+returned,Sennar,Gezira,Janub Al Jazirah,12152
+returned,White Nile,Gezira,Janub Al Jazirah,7190
+returned,Abroad,Gezira,Janub Al Jazirah,38635
+displaced,Gezira,Gezira,Medani Al Kubra,15
+displaced,Blue Nile,Gezira,Medani Al Kubra,1835
+displaced,Khartoum,Gezira,Medani Al Kubra,3950
+displaced,North Darfur,Gezira,Medani Al Kubra,2265
+displaced,North Kordofan,Gezira,Medani Al Kubra,2965
+displaced,Sennar,Gezira,Medani Al Kubra,35
+displaced,South Darfur,Gezira,Medani Al Kubra,750
+displaced,South Kordofan,Gezira,Medani Al Kubra,1610
+displaced,West Darfur,Gezira,Medani Al Kubra,500
+displaced,West Kordofan,Gezira,Medani Al Kubra,1465
+displaced,White Nile,Gezira,Medani Al Kubra,45
+returned,Gezira,Gezira,Medani Al Kubra,9772
+returned,Blue Nile,Gezira,Medani Al Kubra,1540
+returned,Gedaref,Gezira,Medani Al Kubra,27694
+returned,Kassala,Gezira,Medani Al Kubra,9152
+returned,Northern,Gezira,Medani Al Kubra,1776
+returned,Red Sea,Gezira,Medani Al Kubra,1813
+returned,River Nile,Gezira,Medani Al Kubra,4772
+returned,Sennar,Gezira,Medani Al Kubra,6981
+returned,White Nile,Gezira,Medani Al Kubra,4315
+returned,Abroad,Gezira,Medani Al Kubra,24675
+displaced,Khartoum,Gezira,Sharg Al Jazirah,1965
+displaced,North Darfur,Gezira,Sharg Al Jazirah,55
+displaced,North Kordofan,Gezira,Sharg Al Jazirah,165
+displaced,South Darfur,Gezira,Sharg Al Jazirah,30
+displaced,South Kordofan,Gezira,Sharg Al Jazirah,520
+displaced,West Kordofan,Gezira,Sharg Al Jazirah,35
+returned,Gezira,Gezira,Sharg Al Jazirah,49200
+returned,Blue Nile,Gezira,Sharg Al Jazirah,8006
+returned,Gedaref,Gezira,Sharg Al Jazirah,139026
+returned,Kassala,Gezira,Sharg Al Jazirah,46098
+returned,North Kordofan,Gezira,Sharg Al Jazirah,55
+returned,Northern,Gezira,Sharg Al Jazirah,9037
+returned,Red Sea,Gezira,Sharg Al Jazirah,5769
+returned,River Nile,Gezira,Sharg Al Jazirah,27512
+returned,Sennar,Gezira,Sharg Al Jazirah,35248
+returned,White Nile,Gezira,Sharg Al Jazirah,19861
+returned,Abroad,Gezira,Sharg Al Jazirah,124503
+displaced,Khartoum,Gezira,Um Algura,1965
+displaced,North Darfur,Gezira,Um Algura,325
+displaced,North Kordofan,Gezira,Um Algura,735
+displaced,South Kordofan,Gezira,Um Algura,25
+displaced,West Kordofan,Gezira,Um Algura,75
+returned,Gezira,Gezira,Um Algura,35953
+returned,Blue Nile,Gezira,Um Algura,5874
+returned,Gedaref,Gezira,Um Algura,101485
+returned,Kassala,Gezira,Um Algura,33654
+returned,North Kordofan,Gezira,Um Algura,30
+returned,Northern,Gezira,Um Algura,6848
+returned,Red Sea,Gezira,Um Algura,10082
+returned,River Nile,Gezira,Um Algura,14423
+returned,Sennar,Gezira,Um Algura,25748
+returned,White Nile,Gezira,Um Algura,14296
+returned,Abroad,Gezira,Um Algura,99432
+displaced,Blue Nile,Blue Nile,Al Kurmuk,5475
+returned,Blue Nile,Blue Nile,Al Kurmuk,5300
+displaced,Gezira,Blue Nile,Ar Rusayris,4075
+displaced,Blue Nile,Blue Nile,Ar Rusayris,74913
+displaced,Central Darfur,Blue Nile,Ar Rusayris,122
+displaced,Gedaref,Blue Nile,Ar Rusayris,257
+displaced,Khartoum,Blue Nile,Ar Rusayris,5590
+displaced,North Kordofan,Blue Nile,Ar Rusayris,26
+displaced,Sennar,Blue Nile,Ar Rusayris,5492
+displaced,South Darfur,Blue Nile,Ar Rusayris,80
+displaced,South Kordofan,Blue Nile,Ar Rusayris,400
+returned,Gezira,Blue Nile,Ar Rusayris,5
+returned,Blue Nile,Blue Nile,Ar Rusayris,150
+returned,Central Darfur,Blue Nile,Ar Rusayris,17
+returned,East Darfur,Blue Nile,Ar Rusayris,29
+returned,Gedaref,Blue Nile,Ar Rusayris,29
+displaced,Blue Nile,Blue Nile,At Tadamon - BN,4065
+returned,Blue Nile,Blue Nile,At Tadamon - BN,49180
+returned,Sennar,Blue Nile,At Tadamon - BN,420
+returned,Abroad,Blue Nile,At Tadamon - BN,16090
+displaced,Gezira,Blue Nile,Baw,3034
+displaced,Blue Nile,Blue Nile,Baw,95079
+displaced,Khartoum,Blue Nile,Baw,8231
+displaced,North Kordofan,Blue Nile,Baw,15
+displaced,Sennar,Blue Nile,Baw,2605
+displaced,South Darfur,Blue Nile,Baw,80
+returned,Blue Nile,Blue Nile,Baw,510
+returned,Abroad,Blue Nile,Baw,164335
+displaced,Gezira,Blue Nile,Ed Damazine,3150
+displaced,Blue Nile,Blue Nile,Ed Damazine,89374
+displaced,Khartoum,Blue Nile,Ed Damazine,54613
+displaced,North Darfur,Blue Nile,Ed Damazine,355
+displaced,North Kordofan,Blue Nile,Ed Damazine,289
+displaced,Sennar,Blue Nile,Ed Damazine,3738
+displaced,South Darfur,Blue Nile,Ed Damazine,260
+displaced,South Kordofan,Blue Nile,Ed Damazine,191
+displaced,West Darfur,Blue Nile,Ed Damazine,10
+displaced,White Nile,Blue Nile,Ed Damazine,55
+returned,Blue Nile,Blue Nile,Ed Damazine,524
+returned,Central Darfur,Blue Nile,Ed Damazine,10
+returned,Gedaref,Blue Nile,Ed Damazine,217
+returned,Kassala,Blue Nile,Ed Damazine,155
+returned,Khartoum,Blue Nile,Ed Damazine,35
+returned,Northern,Blue Nile,Ed Damazine,15
+returned,Red Sea,Blue Nile,Ed Damazine,115
+returned,Sennar,Blue Nile,Ed Damazine,15
+returned,Abroad,Blue Nile,Ed Damazine,479
+displaced,Gezira,Blue Nile,Geisan,1090
+displaced,Blue Nile,Blue Nile,Geisan,29180
+displaced,Gedaref,Blue Nile,Geisan,100
+displaced,Khartoum,Blue Nile,Geisan,585
+displaced,North Kordofan,Blue Nile,Geisan,50
+displaced,Sennar,Blue Nile,Geisan,145
+displaced,South Kordofan,Blue Nile,Geisan,65
+displaced,White Nile,Blue Nile,Geisan,20
+returned,Blue Nile,Blue Nile,Geisan,2510
+displaced,Gezira,Blue Nile,Wad Al Mahi,60
+displaced,Blue Nile,Blue Nile,Wad Al Mahi,47004
+displaced,Khartoum,Blue Nile,Wad Al Mahi,3441
+displaced,Sennar,Blue Nile,Wad Al Mahi,160
+displaced,South Kordofan,Blue Nile,Wad Al Mahi,20
+returned,Blue Nile,Blue Nile,Wad Al Mahi,4417
+returned,Sennar,Blue Nile,Wad Al Mahi,35
+returned,Abroad,Blue Nile,Wad Al Mahi,15
+displaced,Central Darfur,Central Darfur,Azum,10973
+displaced,Khartoum,Central Darfur,Azum,177
+displaced,North Darfur,Central Darfur,Azum,1993
+displaced,North Kordofan,Central Darfur,Azum,141
+displaced,West Darfur,Central Darfur,Azum,58973
+returned,Central Darfur,Central Darfur,Azum,197
+displaced,Gezira,Central Darfur,Bendasi,35
+displaced,Central Darfur,Central Darfur,Bendasi,32099
+displaced,Khartoum,Central Darfur,Bendasi,85
+displaced,North Darfur,Central Darfur,Bendasi,160
+displaced,South Darfur,Central Darfur,Bendasi,104
+displaced,South Kordofan,Central Darfur,Bendasi,6
+returned,Central Darfur,Central Darfur,Bendasi,15
+displaced,Central Darfur,Central Darfur,Gharb Jabal Marrah,74794
+displaced,Khartoum,Central Darfur,Gharb Jabal Marrah,205
+displaced,North Darfur,Central Darfur,Gharb Jabal Marrah,6892
+displaced,North Kordofan,Central Darfur,Gharb Jabal Marrah,386
+displaced,South Darfur,Central Darfur,Gharb Jabal Marrah,7589
+displaced,South Kordofan,Central Darfur,Gharb Jabal Marrah,30
+displaced,West Darfur,Central Darfur,Gharb Jabal Marrah,12
+displaced,West Kordofan,Central Darfur,Gharb Jabal Marrah,201
+displaced,Gezira,Central Darfur,Mukjar,62
+displaced,Central Darfur,Central Darfur,Mukjar,29478
+displaced,Khartoum,Central Darfur,Mukjar,92
+displaced,North Darfur,Central Darfur,Mukjar,193
+displaced,South Darfur,Central Darfur,Mukjar,1385
+displaced,West Kordofan,Central Darfur,Mukjar,12
+returned,Central Darfur,Central Darfur,Mukjar,250
+displaced,Central Darfur,Central Darfur,Shamal Jabal Marrah,54558
+displaced,Khartoum,Central Darfur,Shamal Jabal Marrah,1050
+displaced,North Darfur,Central Darfur,Shamal Jabal Marrah,112562
+displaced,South Darfur,Central Darfur,Shamal Jabal Marrah,2680
+displaced,Central Darfur,Central Darfur,Um Dukhun,57475
+displaced,Khartoum,Central Darfur,Um Dukhun,165
+displaced,North Darfur,Central Darfur,Um Dukhun,1201
+displaced,South Darfur,Central Darfur,Um Dukhun,4045
+displaced,South Kordofan,Central Darfur,Um Dukhun,3425
+displaced,West Darfur,Central Darfur,Um Dukhun,1750
+displaced,West Kordofan,Central Darfur,Um Dukhun,585
+returned,Central Darfur,Central Darfur,Um Dukhun,150
+returned,South Darfur,Central Darfur,Um Dukhun,325
+displaced,Gezira,Central Darfur,Wadi Salih,75
+displaced,Central Darfur,Central Darfur,Wadi Salih,82200
+displaced,East Darfur,Central Darfur,Wadi Salih,23
+displaced,Khartoum,Central Darfur,Wadi Salih,84
+displaced,North Darfur,Central Darfur,Wadi Salih,423
+displaced,North Kordofan,Central Darfur,Wadi Salih,27
+displaced,South Darfur,Central Darfur,Wadi Salih,430
+displaced,West Darfur,Central Darfur,Wadi Salih,3508
+displaced,Central Darfur,Central Darfur,Wasat Jabal Marrah,131504
+displaced,Khartoum,Central Darfur,Wasat Jabal Marrah,1590
+displaced,North Darfur,Central Darfur,Wasat Jabal Marrah,67354
+displaced,North Kordofan,Central Darfur,Wasat Jabal Marrah,17
+displaced,South Darfur,Central Darfur,Wasat Jabal Marrah,23542
+displaced,South Kordofan,Central Darfur,Wasat Jabal Marrah,9
+displaced,West Darfur,Central Darfur,Wasat Jabal Marrah,1500
+displaced,Gezira,Central Darfur,Zalingi,50
+displaced,Blue Nile,Central Darfur,Zalingi,33
+displaced,Central Darfur,Central Darfur,Zalingi,210858
+displaced,Khartoum,Central Darfur,Zalingi,332
+displaced,North Darfur,Central Darfur,Zalingi,4097
+displaced,North Kordofan,Central Darfur,Zalingi,203
+displaced,South Darfur,Central Darfur,Zalingi,51
+displaced,South Kordofan,Central Darfur,Zalingi,74
+displaced,West Darfur,Central Darfur,Zalingi,4500
+displaced,West Kordofan,Central Darfur,Zalingi,80
+displaced,Gezira,East Darfur,Abu Jabrah,500
+displaced,East Darfur,East Darfur,Abu Jabrah,693
+displaced,Khartoum,East Darfur,Abu Jabrah,37416
+displaced,North Darfur,East Darfur,Abu Jabrah,49
+displaced,North Kordofan,East Darfur,Abu Jabrah,239
+displaced,South Darfur,East Darfur,Abu Jabrah,1560
+displaced,South Kordofan,East Darfur,Abu Jabrah,205
+displaced,West Kordofan,East Darfur,Abu Jabrah,991
+displaced,Gezira,East Darfur,Abu Karinka,207
+displaced,Blue Nile,East Darfur,Abu Karinka,20
+displaced,East Darfur,East Darfur,Abu Karinka,8671
+displaced,Khartoum,East Darfur,Abu Karinka,29761
+displaced,North Darfur,East Darfur,Abu Karinka,634
+displaced,North Kordofan,East Darfur,Abu Karinka,266
+displaced,Sennar,East Darfur,Abu Karinka,178
+displaced,South Kordofan,East Darfur,Abu Karinka,8
+displaced,West Kordofan,East Darfur,Abu Karinka,77
+displaced,Gezira,East Darfur,Ad Du'ayn,30
+displaced,Blue Nile,East Darfur,Ad Du'ayn,70
+displaced,Central Darfur,East Darfur,Ad Du'ayn,1000
+displaced,East Darfur,East Darfur,Ad Du'ayn,84963
+displaced,Khartoum,East Darfur,Ad Du'ayn,44152
+displaced,North Darfur,East Darfur,Ad Du'ayn,25715
+displaced,North Kordofan,East Darfur,Ad Du'ayn,8866
+displaced,South Darfur,East Darfur,Ad Du'ayn,69751
+displaced,South Kordofan,East Darfur,Ad Du'ayn,1425
+displaced,West Kordofan,East Darfur,Ad Du'ayn,798
+displaced,Central Darfur,East Darfur,Adila,326
+displaced,East Darfur,East Darfur,Adila,649
+displaced,Khartoum,East Darfur,Adila,42609
+displaced,North Darfur,East Darfur,Adila,336
+displaced,North Kordofan,East Darfur,Adila,76
+displaced,South Darfur,East Darfur,Adila,3570
+displaced,South Kordofan,East Darfur,Adila,122
+displaced,West Kordofan,East Darfur,Adila,4472
+displaced,East Darfur,East Darfur,Al Firdous,15020
+displaced,Khartoum,East Darfur,Al Firdous,33750
+displaced,North Kordofan,East Darfur,Al Firdous,4
+displaced,South Darfur,East Darfur,Al Firdous,10550
+displaced,South Kordofan,East Darfur,Al Firdous,140
+displaced,West Kordofan,East Darfur,Al Firdous,40
+displaced,Gezira,East Darfur,Assalaya,410
+displaced,Blue Nile,East Darfur,Assalaya,115
+displaced,East Darfur,East Darfur,Assalaya,19970
+displaced,Khartoum,East Darfur,Assalaya,1965
+displaced,North Darfur,East Darfur,Assalaya,1794
+displaced,North Kordofan,East Darfur,Assalaya,496
+displaced,Sennar,East Darfur,Assalaya,300
+displaced,South Darfur,East Darfur,Assalaya,4579
+displaced,South Kordofan,East Darfur,Assalaya,15
+displaced,West Kordofan,East Darfur,Assalaya,337
+displaced,Blue Nile,East Darfur,Bahr Al Arab,9
+displaced,East Darfur,East Darfur,Bahr Al Arab,14750
+displaced,Khartoum,East Darfur,Bahr Al Arab,44500
+displaced,North Darfur,East Darfur,Bahr Al Arab,811
+displaced,North Kordofan,East Darfur,Bahr Al Arab,50
+displaced,South Darfur,East Darfur,Bahr Al Arab,2002
+displaced,South Kordofan,East Darfur,Bahr Al Arab,38
+displaced,West Kordofan,East Darfur,Bahr Al Arab,383
+displaced,East Darfur,East Darfur,Shia'ria,7012
+displaced,Khartoum,East Darfur,Shia'ria,59455
+displaced,North Darfur,East Darfur,Shia'ria,31915
+displaced,North Kordofan,East Darfur,Shia'ria,11
+displaced,South Darfur,East Darfur,Shia'ria,112424
+displaced,West Darfur,East Darfur,Shia'ria,25
+displaced,East Darfur,East Darfur,Yassin,5939
+displaced,Khartoum,East Darfur,Yassin,58935
+displaced,North Darfur,East Darfur,Yassin,1924
+displaced,North Kordofan,East Darfur,Yassin,120
+displaced,South Darfur,East Darfur,Yassin,9531
+displaced,South Kordofan,East Darfur,Yassin,100
+displaced,West Kordofan,East Darfur,Yassin,76
+displaced,Gezira,Gedaref,Al Butanah,765
+displaced,Central Darfur,Gedaref,Al Butanah,45
+displaced,Khartoum,Gedaref,Al Butanah,221
+displaced,North Darfur,Gedaref,Al Butanah,5
+displaced,Sennar,Gedaref,Al Butanah,60
+displaced,Khartoum,Gedaref,Al Fao,10
+displaced,Khartoum,Gedaref,Al Fashaga,490
+displaced,Gezira,Gedaref,Al Galabat Al Gharbyah - Kassab,3983
+displaced,Khartoum,Gedaref,Al Galabat Al Gharbyah - Kassab,13482
+displaced,North Darfur,Gedaref,Al Galabat Al Gharbyah - Kassab,50
+displaced,Sennar,Gedaref,Al Galabat Al Gharbyah - Kassab,3631
+displaced,South Darfur,Gedaref,Al Galabat Al Gharbyah - Kassab,100
+displaced,Gezira,Gedaref,Al Mafaza,75
+displaced,Khartoum,Gedaref,Al Mafaza,966
+displaced,North Kordofan,Gedaref,Al Mafaza,5
+displaced,Sennar,Gedaref,Al Mafaza,130
+displaced,South Kordofan,Gedaref,Al Mafaza,75
+displaced,Gezira,Gedaref,Al Qureisha,1795
+displaced,Khartoum,Gedaref,Al Qureisha,956
+displaced,North Darfur,Gedaref,Al Qureisha,115
+displaced,Sennar,Gedaref,Al Qureisha,210
+displaced,South Darfur,Gedaref,Al Qureisha,20
+displaced,South Kordofan,Gedaref,Al Qureisha,200
+displaced,Gezira,Gedaref,Ar Rahad,2065
+displaced,Blue Nile,Gedaref,Ar Rahad,3505
+displaced,Khartoum,Gedaref,Ar Rahad,6473
+displaced,North Darfur,Gedaref,Ar Rahad,560
+displaced,South Darfur,Gedaref,Ar Rahad,30
+displaced,South Kordofan,Gedaref,Ar Rahad,80
+displaced,Gezira,Gedaref,Basundah,977
+displaced,Khartoum,Gedaref,Basundah,612
+displaced,North Darfur,Gedaref,Basundah,158
+displaced,Sennar,Gedaref,Basundah,130
+displaced,Khartoum,Gedaref,Gala'a Al Nahal,6127
+displaced,Gezira,Gedaref,Galabat Ash-Shargiah,200
+displaced,Blue Nile,Gedaref,Galabat Ash-Shargiah,500
+displaced,Central Darfur,Gedaref,Galabat Ash-Shargiah,200
+displaced,East Darfur,Gedaref,Galabat Ash-Shargiah,600
+displaced,Gedaref,Gedaref,Galabat Ash-Shargiah,300
+displaced,Khartoum,Gedaref,Galabat Ash-Shargiah,4028
+displaced,North Darfur,Gedaref,Galabat Ash-Shargiah,500
+displaced,North Kordofan,Gedaref,Galabat Ash-Shargiah,150
+displaced,Sennar,Gedaref,Galabat Ash-Shargiah,400
+displaced,South Darfur,Gedaref,Galabat Ash-Shargiah,1700
+displaced,South Kordofan,Gedaref,Galabat Ash-Shargiah,10
+displaced,West Darfur,Gedaref,Galabat Ash-Shargiah,1000
+displaced,West Kordofan,Gedaref,Galabat Ash-Shargiah,500
+displaced,Gezira,Gedaref,Madeinat Al Gedaref,17732
+displaced,Blue Nile,Gedaref,Madeinat Al Gedaref,355
+displaced,Central Darfur,Gedaref,Madeinat Al Gedaref,450
+displaced,East Darfur,Gedaref,Madeinat Al Gedaref,60
+displaced,Khartoum,Gedaref,Madeinat Al Gedaref,58434
+displaced,North Darfur,Gedaref,Madeinat Al Gedaref,3265
+displaced,North Kordofan,Gedaref,Madeinat Al Gedaref,565
+displaced,Sennar,Gedaref,Madeinat Al Gedaref,7010
+displaced,South Kordofan,Gedaref,Madeinat Al Gedaref,335
+displaced,West Darfur,Gedaref,Madeinat Al Gedaref,14
+displaced,Gezira,Gedaref,Wasat Al Gedaref,1059
+displaced,Blue Nile,Gedaref,Wasat Al Gedaref,270
+displaced,Central Darfur,Gedaref,Wasat Al Gedaref,440
+displaced,East Darfur,Gedaref,Wasat Al Gedaref,800
+displaced,Khartoum,Gedaref,Wasat Al Gedaref,2103
+displaced,North Darfur,Gedaref,Wasat Al Gedaref,870
+displaced,North Kordofan,Gedaref,Wasat Al Gedaref,253
+displaced,River Nile,Gedaref,Wasat Al Gedaref,90
+displaced,Sennar,Gedaref,Wasat Al Gedaref,103
+displaced,South Darfur,Gedaref,Wasat Al Gedaref,450
+displaced,South Kordofan,Gedaref,Wasat Al Gedaref,200
+displaced,West Darfur,Gedaref,Wasat Al Gedaref,103
+displaced,White Nile,Gedaref,Wasat Al Gedaref,80
+displaced,Gezira,Kassala,Halfa Aj Jadeedah,4519
+displaced,Khartoum,Kassala,Halfa Aj Jadeedah,6669
+displaced,West Kordofan,Kassala,Halfa Aj Jadeedah,134
+displaced,Gezira,Kassala,Madeinat Kassala,1900
+displaced,Khartoum,Kassala,Madeinat Kassala,6920
+displaced,North Darfur,Kassala,Madeinat Kassala,1050
+displaced,North Kordofan,Kassala,Madeinat Kassala,75
+displaced,South Kordofan,Kassala,Madeinat Kassala,830
+displaced,West Kordofan,Kassala,Madeinat Kassala,320
+displaced,Gezira,Kassala,Reifi Aroma,580
+displaced,Kassala,Kassala,Reifi Aroma,5310
+displaced,Khartoum,Kassala,Reifi Aroma,805
+displaced,Gezira,Kassala,Reifi Hamashkureib,335
+displaced,Khartoum,Kassala,Reifi Hamashkureib,260
+displaced,Gezira,Kassala,Reifi Kassla,925
+displaced,Khartoum,Kassala,Reifi Kassla,1535
+displaced,North Kordofan,Kassala,Reifi Kassla,255
+displaced,Gezira,Kassala,Reifi Khashm Elgirba,1125
+displaced,Khartoum,Kassala,Reifi Khashm Elgirba,1980
+displaced,Sennar,Kassala,Reifi Khashm Elgirba,35
+displaced,Gezira,Kassala,Reifi Nahr Atbara,855
+displaced,Khartoum,Kassala,Reifi Nahr Atbara,515
+displaced,Gezira,Kassala,Reifi Shamal Ad Delta,300
+displaced,Kassala,Kassala,Reifi Shamal Ad Delta,80
+displaced,Khartoum,Kassala,Reifi Shamal Ad Delta,1697
+displaced,Gezira,Kassala,Reifi Telkok,970
+displaced,Kassala,Kassala,Reifi Telkok,500
+displaced,Khartoum,Kassala,Reifi Telkok,1155
+displaced,Gezira,Kassala,Reifi Wad Elhilaiw,1050
+displaced,Gedaref,Kassala,Reifi Wad Elhilaiw,100
+displaced,Khartoum,Kassala,Reifi Wad Elhilaiw,550
+displaced,Gezira,Khartoum,Bahri,55
+displaced,Central Darfur,Khartoum,Bahri,40
+displaced,East Darfur,Khartoum,Bahri,10
+displaced,Khartoum,Khartoum,Bahri,16411
+displaced,North Darfur,Khartoum,Bahri,1665
+displaced,North Kordofan,Khartoum,Bahri,2326
+displaced,South Darfur,Khartoum,Bahri,10
+displaced,South Kordofan,Khartoum,Bahri,538
+displaced,West Darfur,Khartoum,Bahri,195
+displaced,West Kordofan,Khartoum,Bahri,640
+displaced,White Nile,Khartoum,Bahri,90
+returned,Gezira,Khartoum,Bahri,6943
+returned,Blue Nile,Khartoum,Bahri,9858
+returned,Gedaref,Khartoum,Bahri,15566
+returned,Kassala,Khartoum,Bahri,14502
+returned,Khartoum,Khartoum,Bahri,148149
+returned,North Darfur,Khartoum,Bahri,150
+returned,North Kordofan,Khartoum,Bahri,3955
+returned,Northern,Khartoum,Bahri,61313
+returned,Red Sea,Khartoum,Bahri,38617
+returned,River Nile,Khartoum,Bahri,267709
+returned,Sennar,Khartoum,Bahri,1969
+returned,West Kordofan,Khartoum,Bahri,20
+returned,White Nile,Khartoum,Bahri,9247
+returned,Abroad,Khartoum,Bahri,105813
+displaced,Gezira,Khartoum,Jebel Awlia,275
+displaced,Central Darfur,Khartoum,Jebel Awlia,335
+displaced,East Darfur,Khartoum,Jebel Awlia,550
+displaced,Khartoum,Khartoum,Jebel Awlia,14892
+displaced,North Darfur,Khartoum,Jebel Awlia,4936
+displaced,North Kordofan,Khartoum,Jebel Awlia,10305
+displaced,South Darfur,Khartoum,Jebel Awlia,1570
+displaced,South Kordofan,Khartoum,Jebel Awlia,2916
+displaced,West Darfur,Khartoum,Jebel Awlia,855
+displaced,West Kordofan,Khartoum,Jebel Awlia,1350
+displaced,White Nile,Khartoum,Jebel Awlia,125
+returned,Gezira,Khartoum,Jebel Awlia,74451
+returned,Blue Nile,Khartoum,Jebel Awlia,13925
+returned,East Darfur,Khartoum,Jebel Awlia,10
+returned,Gedaref,Khartoum,Jebel Awlia,27471
+returned,Kassala,Khartoum,Jebel Awlia,33752
+returned,Khartoum,Khartoum,Jebel Awlia,30881
+returned,North Darfur,Khartoum,Jebel Awlia,135
+returned,North Kordofan,Khartoum,Jebel Awlia,1955
+returned,Northern,Khartoum,Jebel Awlia,45653
+returned,Red Sea,Khartoum,Jebel Awlia,41090
+returned,River Nile,Khartoum,Jebel Awlia,60880
+returned,Sennar,Khartoum,Jebel Awlia,17015
+returned,South Darfur,Khartoum,Jebel Awlia,60
+returned,South Kordofan,Khartoum,Jebel Awlia,250
+returned,West Darfur,Khartoum,Jebel Awlia,800
+returned,West Kordofan,Khartoum,Jebel Awlia,345
+returned,White Nile,Khartoum,Jebel Awlia,60881
+returned,Abroad,Khartoum,Jebel Awlia,31715
+displaced,Gezira,Khartoum,Karrari,653
+displaced,Blue Nile,Khartoum,Karrari,320
+displaced,Central Darfur,Khartoum,Karrari,1097
+displaced,East Darfur,Khartoum,Karrari,1140
+displaced,Khartoum,Khartoum,Karrari,20345
+displaced,North Darfur,Khartoum,Karrari,20739
+displaced,North Kordofan,Khartoum,Karrari,27294
+displaced,Sennar,Khartoum,Karrari,196
+displaced,South Darfur,Khartoum,Karrari,2080
+displaced,South Kordofan,Khartoum,Karrari,16731
+displaced,West Darfur,Khartoum,Karrari,577
+displaced,West Kordofan,Khartoum,Karrari,7783
+displaced,White Nile,Khartoum,Karrari,395
+returned,Gezira,Khartoum,Karrari,3054
+returned,Blue Nile,Khartoum,Karrari,949
+returned,East Darfur,Khartoum,Karrari,100
+returned,Gedaref,Khartoum,Karrari,3788
+returned,Kassala,Khartoum,Karrari,1983
+returned,Khartoum,Khartoum,Karrari,26134
+returned,North Darfur,Khartoum,Karrari,1458
+returned,North Kordofan,Khartoum,Karrari,1938
+returned,Northern,Khartoum,Karrari,6911
+returned,Red Sea,Khartoum,Karrari,6717
+returned,River Nile,Khartoum,Karrari,14495
+returned,Sennar,Khartoum,Karrari,3412
+returned,South Darfur,Khartoum,Karrari,128
+returned,South Kordofan,Khartoum,Karrari,605
+returned,West Darfur,Khartoum,Karrari,100
+returned,West Kordofan,Khartoum,Karrari,145
+returned,White Nile,Khartoum,Karrari,2825
+returned,Abroad,Khartoum,Karrari,15892
+displaced,Gezira,Khartoum,Khartoum,10
+displaced,Blue Nile,Khartoum,Khartoum,5
+displaced,Central Darfur,Khartoum,Khartoum,15
+displaced,East Darfur,Khartoum,Khartoum,5
+displaced,Khartoum,Khartoum,Khartoum,526
+displaced,North Darfur,Khartoum,Khartoum,512
+displaced,North Kordofan,Khartoum,Khartoum,1614
+displaced,Sennar,Khartoum,Khartoum,3
+displaced,South Darfur,Khartoum,Khartoum,10
+displaced,South Kordofan,Khartoum,Khartoum,277
+displaced,West Darfur,Khartoum,Khartoum,5
+displaced,West Kordofan,Khartoum,Khartoum,788
+displaced,White Nile,Khartoum,Khartoum,53
+returned,Gezira,Khartoum,Khartoum,15408
+returned,Blue Nile,Khartoum,Khartoum,2246
+returned,Gedaref,Khartoum,Khartoum,10141
+returned,Kassala,Khartoum,Khartoum,16816
+returned,Khartoum,Khartoum,Khartoum,13951
+returned,North Darfur,Khartoum,Khartoum,20
+returned,North Kordofan,Khartoum,Khartoum,521
+returned,Northern,Khartoum,Khartoum,29837
+returned,Red Sea,Khartoum,Khartoum,12185
+returned,River Nile,Khartoum,Khartoum,33771
+returned,Sennar,Khartoum,Khartoum,2572
+returned,South Darfur,Khartoum,Khartoum,5
+returned,South Kordofan,Khartoum,Khartoum,144
+returned,West Darfur,Khartoum,Khartoum,15
+returned,West Kordofan,Khartoum,Khartoum,80
+returned,White Nile,Khartoum,Khartoum,8962
+returned,Abroad,Khartoum,Khartoum,36957
+displaced,Gezira,Khartoum,Sharg An Neel,4608
+displaced,Blue Nile,Khartoum,Sharg An Neel,446
+displaced,Khartoum,Khartoum,Sharg An Neel,30506
+displaced,North Darfur,Khartoum,Sharg An Neel,2035
+displaced,North Kordofan,Khartoum,Sharg An Neel,3205
+displaced,Sennar,Khartoum,Sharg An Neel,55
+displaced,South Darfur,Khartoum,Sharg An Neel,530
+displaced,South Kordofan,Khartoum,Sharg An Neel,7886
+displaced,West Darfur,Khartoum,Sharg An Neel,225
+displaced,West Kordofan,Khartoum,Sharg An Neel,1625
+returned,Gezira,Khartoum,Sharg An Neel,31318
+returned,Blue Nile,Khartoum,Sharg An Neel,10348
+returned,Central Darfur,Khartoum,Sharg An Neel,613
+returned,East Darfur,Khartoum,Sharg An Neel,400
+returned,Gedaref,Khartoum,Sharg An Neel,30406
+returned,Kassala,Khartoum,Sharg An Neel,29758
+returned,Khartoum,Khartoum,Sharg An Neel,102302
+returned,North Darfur,Khartoum,Sharg An Neel,110
+returned,North Kordofan,Khartoum,Sharg An Neel,747
+returned,Northern,Khartoum,Sharg An Neel,46573
+returned,Red Sea,Khartoum,Sharg An Neel,46451
+returned,River Nile,Khartoum,Sharg An Neel,112705
+returned,Sennar,Khartoum,Sharg An Neel,15135
+returned,South Darfur,Khartoum,Sharg An Neel,405
+returned,South Kordofan,Khartoum,Sharg An Neel,1625
+returned,West Darfur,Khartoum,Sharg An Neel,200
+returned,West Kordofan,Khartoum,Sharg An Neel,1190
+returned,White Nile,Khartoum,Sharg An Neel,16027
+returned,Abroad,Khartoum,Sharg An Neel,120244
+displaced,Gezira,Khartoum,Um Bada,4300
+displaced,Blue Nile,Khartoum,Um Bada,680
+displaced,Central Darfur,Khartoum,Um Bada,317
+displaced,East Darfur,Khartoum,Um Bada,1795
+displaced,Khartoum,Khartoum,Um Bada,26706
+displaced,North Darfur,Khartoum,Um Bada,27883
+displaced,North Kordofan,Khartoum,Um Bada,73526
+displaced,Sennar,Khartoum,Um Bada,175
+displaced,South Darfur,Khartoum,Um Bada,1968
+displaced,South Kordofan,Khartoum,Um Bada,17977
+displaced,West Darfur,Khartoum,Um Bada,2085
+displaced,West Kordofan,Khartoum,Um Bada,11493
+displaced,White Nile,Khartoum,Um Bada,3280
+returned,Gezira,Khartoum,Um Bada,14490
+returned,Blue Nile,Khartoum,Um Bada,3625
+returned,Central Darfur,Khartoum,Um Bada,760
+returned,East Darfur,Khartoum,Um Bada,1540
+returned,Gedaref,Khartoum,Um Bada,10217
+returned,Kassala,Khartoum,Um Bada,13139
+returned,Khartoum,Khartoum,Um Bada,252582
+returned,North Darfur,Khartoum,Um Bada,4615
+returned,North Kordofan,Khartoum,Um Bada,27480
+returned,Northern,Khartoum,Um Bada,74490
+returned,Red Sea,Khartoum,Um Bada,12310
+returned,River Nile,Khartoum,Um Bada,58707
+returned,Sennar,Khartoum,Um Bada,12902
+returned,South Darfur,Khartoum,Um Bada,435
+returned,South Kordofan,Khartoum,Um Bada,1685
+returned,West Darfur,Khartoum,Um Bada,1040
+returned,West Kordofan,Khartoum,Um Bada,2275
+returned,White Nile,Khartoum,Um Bada,21460
+returned,Abroad,Khartoum,Um Bada,50685
+displaced,Gezira,Khartoum,Um Durman,787
+displaced,Blue Nile,Khartoum,Um Durman,500
+displaced,East Darfur,Khartoum,Um Durman,5
+displaced,Khartoum,Khartoum,Um Durman,26377
+displaced,North Darfur,Khartoum,Um Durman,10824
+displaced,North Kordofan,Khartoum,Um Durman,21070
+displaced,Sennar,Khartoum,Um Durman,53
+displaced,South Darfur,Khartoum,Um Durman,480
+displaced,South Kordofan,Khartoum,Um Durman,9092
+displaced,West Kordofan,Khartoum,Um Durman,5743
+displaced,White Nile,Khartoum,Um Durman,772
+returned,Gezira,Khartoum,Um Durman,9082
+returned,Blue Nile,Khartoum,Um Durman,2848
+returned,Gedaref,Khartoum,Um Durman,4514
+returned,Kassala,Khartoum,Um Durman,3958
+returned,Khartoum,Khartoum,Um Durman,235335
+returned,North Darfur,Khartoum,Um Durman,280
+returned,North Kordofan,Khartoum,Um Durman,555
+returned,Northern,Khartoum,Um Durman,16087
+returned,Red Sea,Khartoum,Um Durman,7564
+returned,River Nile,Khartoum,Um Durman,42595
+returned,Sennar,Khartoum,Um Durman,3889
+returned,South Darfur,Khartoum,Um Durman,15
+returned,South Kordofan,Khartoum,Um Durman,43
+returned,West Darfur,Khartoum,Um Durman,15
+returned,West Kordofan,Khartoum,Um Durman,50
+returned,White Nile,Khartoum,Um Durman,14417
+returned,Abroad,Khartoum,Um Durman,13139
+displaced,Khartoum,North Darfur,Al Fasher,100
+displaced,North Darfur,North Darfur,Al Fasher,154541
+returned,North Darfur,North Darfur,Al Fasher,8485
+displaced,Khartoum,North Darfur,Al Koma,25
+displaced,North Darfur,North Darfur,Al Koma,28153
+displaced,South Darfur,North Darfur,Al Koma,165
+returned,North Darfur,North Darfur,Al Koma,15615
+displaced,East Darfur,North Darfur,Al lait,3908
+displaced,Khartoum,North Darfur,Al lait,2686
+displaced,North Darfur,North Darfur,Al lait,5412
+displaced,North Kordofan,North Darfur,Al lait,2649
+displaced,South Darfur,North Darfur,Al lait,2862
+displaced,West Darfur,North Darfur,Al lait,35
+displaced,North Darfur,North Darfur,Al Malha,103743
+returned,North Darfur,North Darfur,Al Malha,3260
+displaced,Central Darfur,North Darfur,As Serief,425
+displaced,Khartoum,North Darfur,As Serief,20
+displaced,North Darfur,North Darfur,As Serief,7495
+displaced,South Darfur,North Darfur,As Serief,245
+displaced,West Darfur,North Darfur,As Serief,315
+returned,North Darfur,North Darfur,As Serief,1400
+displaced,North Darfur,North Darfur,At Tawisha,6552
+displaced,East Darfur,North Darfur,Dar As Salam,3
+displaced,North Darfur,North Darfur,Dar As Salam,125047
+displaced,South Darfur,North Darfur,Dar As Salam,23312
+returned,North Darfur,North Darfur,Dar As Salam,17380
+displaced,Central Darfur,North Darfur,Kebkabiya,2970
+displaced,Khartoum,North Darfur,Kebkabiya,1850
+displaced,North Darfur,North Darfur,Kebkabiya,115925
+displaced,South Darfur,North Darfur,Kebkabiya,2165
+displaced,West Darfur,North Darfur,Kebkabiya,5700
+returned,Khartoum,North Darfur,Kebkabiya,3
+returned,North Darfur,North Darfur,Kebkabiya,3322
+returned,South Darfur,North Darfur,Kebkabiya,20
+displaced,Khartoum,North Darfur,Kelemando,70
+displaced,North Darfur,North Darfur,Kelemando,21785
+displaced,South Darfur,North Darfur,Kelemando,470
+returned,North Darfur,North Darfur,Kelemando,968
+displaced,Khartoum,North Darfur,Kernoi,20
+displaced,North Darfur,North Darfur,Kernoi,1720
+displaced,South Darfur,North Darfur,Kernoi,115
+displaced,West Darfur,North Darfur,Kernoi,15
+returned,North Darfur,North Darfur,Kernoi,1065
+displaced,Khartoum,North Darfur,Kutum,365
+displaced,North Darfur,North Darfur,Kutum,148400
+displaced,South Darfur,North Darfur,Kutum,105
+displaced,West Darfur,North Darfur,Kutum,10
+returned,North Darfur,North Darfur,Kutum,52625
+displaced,North Darfur,North Darfur,Melit,64709
+displaced,South Darfur,North Darfur,Melit,40
+returned,North Darfur,North Darfur,Melit,3450
+returned,Abroad,North Darfur,Melit,5
+displaced,Central Darfur,North Darfur,Saraf Omra,18977
+displaced,Khartoum,North Darfur,Saraf Omra,850
+displaced,North Darfur,North Darfur,Saraf Omra,40158
+displaced,South Darfur,North Darfur,Saraf Omra,3515
+displaced,West Darfur,North Darfur,Saraf Omra,4500
+returned,North Darfur,North Darfur,Saraf Omra,15790
+displaced,Central Darfur,North Darfur,Tawila,4638
+displaced,Khartoum,North Darfur,Tawila,715
+displaced,North Darfur,North Darfur,Tawila,695625
+displaced,South Darfur,North Darfur,Tawila,9159
+returned,North Darfur,North Darfur,Tawila,142613
+displaced,North Darfur,North Darfur,Um Baru,17848
+returned,North Darfur,North Darfur,Um Baru,800
+displaced,North Darfur,North Darfur,Um Kadadah,31970
+returned,North Darfur,North Darfur,Um Kadadah,1560
+displaced,Blue Nile,North Kordofan,Ar Rahad,519
+displaced,Khartoum,North Kordofan,Ar Rahad,6383
+displaced,North Kordofan,North Kordofan,Ar Rahad,13515
+displaced,South Kordofan,North Kordofan,Ar Rahad,6776
+displaced,West Kordofan,North Kordofan,Ar Rahad,94
+displaced,Khartoum,North Kordofan,Bara,6330
+displaced,North Kordofan,North Kordofan,Bara,1915
+displaced,Khartoum,North Kordofan,Gebrat Al Sheikh,5900
+displaced,North Kordofan,North Kordofan,Gebrat Al Sheikh,2455
+displaced,West Kordofan,North Kordofan,Gebrat Al Sheikh,198
+displaced,Khartoum,North Kordofan,Gharb Bara,4690
+displaced,North Kordofan,North Kordofan,Gharb Bara,3431
+displaced,Red Sea,North Kordofan,Gharb Bara,10
+displaced,River Nile,North Kordofan,Gharb Bara,5
+displaced,South Darfur,North Kordofan,Gharb Bara,5
+displaced,South Kordofan,North Kordofan,Gharb Bara,45
+displaced,West Kordofan,North Kordofan,Gharb Bara,1650
+displaced,White Nile,North Kordofan,Gharb Bara,5
+displaced,Blue Nile,North Kordofan,Sheikan,176
+displaced,Central Darfur,North Kordofan,Sheikan,756
+displaced,East Darfur,North Kordofan,Sheikan,61
+displaced,Khartoum,North Kordofan,Sheikan,5477
+displaced,North Darfur,North Kordofan,Sheikan,4167
+displaced,North Kordofan,North Kordofan,Sheikan,70851
+displaced,South Darfur,North Kordofan,Sheikan,629
+displaced,South Kordofan,North Kordofan,Sheikan,50765
+displaced,West Darfur,North Kordofan,Sheikan,235
+displaced,West Kordofan,North Kordofan,Sheikan,11270
+displaced,White Nile,North Kordofan,Sheikan,215
+displaced,Khartoum,North Kordofan,Soudari,2938
+displaced,North Kordofan,North Kordofan,Soudari,1030
+displaced,Khartoum,North Kordofan,Um Dam Haj Ahmed,12089
+displaced,North Kordofan,North Kordofan,Um Dam Haj Ahmed,200
+displaced,Blue Nile,North Kordofan,Um Rawaba,297
+displaced,Gedaref,North Kordofan,Um Rawaba,20
+displaced,Khartoum,North Kordofan,Um Rawaba,8191
+displaced,North Kordofan,North Kordofan,Um Rawaba,8622
+displaced,South Darfur,North Kordofan,Um Rawaba,25
+displaced,South Kordofan,North Kordofan,Um Rawaba,15295
+displaced,West Kordofan,North Kordofan,Um Rawaba,245
+displaced,White Nile,North Kordofan,Um Rawaba,310
+displaced,Gezira,Northern,Ad Dabbah,356
+displaced,Khartoum,Northern,Ad Dabbah,28955
+displaced,North Darfur,Northern,Ad Dabbah,33282
+displaced,North Kordofan,Northern,Ad Dabbah,12932
+displaced,Sennar,Northern,Ad Dabbah,155
+displaced,South Kordofan,Northern,Ad Dabbah,200
+displaced,West Darfur,Northern,Ad Dabbah,50
+displaced,West Kordofan,Northern,Ad Dabbah,192
+displaced,Gezira,Northern,Al Burgaig,1175
+displaced,Khartoum,Northern,Al Burgaig,19159
+displaced,North Darfur,Northern,Al Burgaig,685
+displaced,North Kordofan,Northern,Al Burgaig,475
+displaced,Sennar,Northern,Al Burgaig,39
+displaced,South Kordofan,Northern,Al Burgaig,4012
+displaced,West Darfur,Northern,Al Burgaig,85
+displaced,West Kordofan,Northern,Al Burgaig,63
+displaced,White Nile,Northern,Al Burgaig,5
+displaced,Gezira,Northern,Al Golid,212
+displaced,Khartoum,Northern,Al Golid,28377
+displaced,North Darfur,Northern,Al Golid,1455
+displaced,North Kordofan,Northern,Al Golid,2164
+displaced,Sennar,Northern,Al Golid,55
+displaced,South Darfur,Northern,Al Golid,5
+displaced,White Nile,Northern,Al Golid,15
+displaced,Gezira,Northern,Delgo,353
+displaced,Blue Nile,Northern,Delgo,60
+displaced,Gedaref,Northern,Delgo,95
+displaced,Khartoum,Northern,Delgo,21546
+displaced,North Darfur,Northern,Delgo,421
+displaced,North Kordofan,Northern,Delgo,989
+displaced,Northern,Northern,Delgo,475
+displaced,Sennar,Northern,Delgo,145
+displaced,South Darfur,Northern,Delgo,39
+displaced,South Kordofan,Northern,Delgo,20
+displaced,West Kordofan,Northern,Delgo,30
+displaced,White Nile,Northern,Delgo,15
+displaced,Gezira,Northern,Dongola,2094
+displaced,Blue Nile,Northern,Dongola,95
+displaced,Kassala,Northern,Dongola,5
+displaced,Khartoum,Northern,Dongola,44241
+displaced,North Darfur,Northern,Dongola,7363
+displaced,North Kordofan,Northern,Dongola,7696
+displaced,Northern,Northern,Dongola,342
+displaced,Sennar,Northern,Dongola,339
+displaced,South Darfur,Northern,Dongola,4
+displaced,South Kordofan,Northern,Dongola,90
+displaced,West Darfur,Northern,Dongola,125
+displaced,West Kordofan,Northern,Dongola,225
+displaced,White Nile,Northern,Dongola,28
+displaced,Gezira,Northern,Halfa,2366
+displaced,Gedaref,Northern,Halfa,65
+displaced,Kassala,Northern,Halfa,250
+displaced,Khartoum,Northern,Halfa,24258
+displaced,North Darfur,Northern,Halfa,1290
+displaced,North Kordofan,Northern,Halfa,972
+displaced,River Nile,Northern,Halfa,10
+displaced,Sennar,Northern,Halfa,1351
+displaced,South Darfur,Northern,Halfa,159
+displaced,White Nile,Northern,Halfa,90
+displaced,Gezira,Northern,Merwoe,110
+displaced,Khartoum,Northern,Merwoe,32576
+displaced,North Darfur,Northern,Merwoe,630
+displaced,North Kordofan,Northern,Merwoe,88
+displaced,Northern,Northern,Merwoe,2180
+displaced,Sennar,Northern,Merwoe,10
+displaced,North Darfur,Red Sea,Agig,10
+displaced,Red Sea,Red Sea,Agig,41
+displaced,Gezira,Red Sea,Al Ganab,30
+displaced,Khartoum,Red Sea,Al Ganab,5
+displaced,Red Sea,Red Sea,Al Ganab,1117
+displaced,Sennar,Red Sea,Al Ganab,5
+displaced,Gezira,Red Sea,Dordieb,150
+displaced,Blue Nile,Red Sea,Dordieb,10
+displaced,Khartoum,Red Sea,Dordieb,555
+displaced,North Darfur,Red Sea,Dordieb,15
+displaced,North Kordofan,Red Sea,Dordieb,10
+displaced,Red Sea,Red Sea,Dordieb,855
+displaced,Sennar,Red Sea,Dordieb,140
+displaced,South Darfur,Red Sea,Dordieb,10
+displaced,West Kordofan,Red Sea,Dordieb,15
+displaced,White Nile,Red Sea,Dordieb,10
+displaced,Khartoum,Red Sea,Hala'ib,98
+displaced,North Kordofan,Red Sea,Hala'ib,30
+displaced,Red Sea,Red Sea,Hala'ib,266
+displaced,Gezira,Red Sea,Haya,455
+displaced,Blue Nile,Red Sea,Haya,205
+displaced,Central Darfur,Red Sea,Haya,15
+displaced,Gedaref,Red Sea,Haya,40
+displaced,Khartoum,Red Sea,Haya,590
+displaced,North Darfur,Red Sea,Haya,55
+displaced,North Kordofan,Red Sea,Haya,10
+displaced,Red Sea,Red Sea,Haya,2615
+displaced,Sennar,Red Sea,Haya,220
+displaced,South Kordofan,Red Sea,Haya,5
+displaced,West Darfur,Red Sea,Haya,5
+displaced,Red Sea,Red Sea,Jubayt Elma'aadin,149
+displaced,Gezira,Red Sea,Port Sudan,2093
+displaced,Blue Nile,Red Sea,Port Sudan,253
+displaced,Central Darfur,Red Sea,Port Sudan,159
+displaced,East Darfur,Red Sea,Port Sudan,335
+displaced,Gedaref,Red Sea,Port Sudan,79
+displaced,Khartoum,Red Sea,Port Sudan,27683
+displaced,North Darfur,Red Sea,Port Sudan,8031
+displaced,North Kordofan,Red Sea,Port Sudan,7574
+displaced,Red Sea,Red Sea,Port Sudan,9001
+displaced,River Nile,Red Sea,Port Sudan,5
+displaced,Sennar,Red Sea,Port Sudan,1824
+displaced,South Darfur,Red Sea,Port Sudan,2324
+displaced,South Kordofan,Red Sea,Port Sudan,5569
+displaced,West Darfur,Red Sea,Port Sudan,217
+displaced,West Kordofan,Red Sea,Port Sudan,1308
+displaced,White Nile,Red Sea,Port Sudan,84
+displaced,Gezira,Red Sea,Sawakin,40
+displaced,Central Darfur,Red Sea,Sawakin,5
+displaced,Khartoum,Red Sea,Sawakin,351
+displaced,North Darfur,Red Sea,Sawakin,29
+displaced,North Kordofan,Red Sea,Sawakin,67
+displaced,Red Sea,Red Sea,Sawakin,330
+displaced,Sennar,Red Sea,Sawakin,15
+displaced,South Darfur,Red Sea,Sawakin,11
+displaced,South Kordofan,Red Sea,Sawakin,5
+displaced,West Kordofan,Red Sea,Sawakin,20
+displaced,Gezira,Red Sea,Sinkat,285
+displaced,Blue Nile,Red Sea,Sinkat,10
+displaced,Central Darfur,Red Sea,Sinkat,15
+displaced,East Darfur,Red Sea,Sinkat,20
+displaced,Khartoum,Red Sea,Sinkat,1992
+displaced,North Darfur,Red Sea,Sinkat,346
+displaced,North Kordofan,Red Sea,Sinkat,347
+displaced,Red Sea,Red Sea,Sinkat,547
+displaced,Sennar,Red Sea,Sinkat,37
+displaced,South Darfur,Red Sea,Sinkat,85
+displaced,South Kordofan,Red Sea,Sinkat,34
+displaced,West Darfur,Red Sea,Sinkat,30
+displaced,West Kordofan,Red Sea,Sinkat,50
+displaced,White Nile,Red Sea,Sinkat,15
+displaced,Khartoum,Red Sea,Tawkar,60
+displaced,North Darfur,Red Sea,Tawkar,225
+displaced,North Kordofan,Red Sea,Tawkar,5
+displaced,Red Sea,Red Sea,Tawkar,6029
+displaced,Sennar,Red Sea,Tawkar,10
+displaced,South Darfur,Red Sea,Tawkar,5
+displaced,South Kordofan,Red Sea,Tawkar,5
+displaced,Gezira,River Nile,Abu Hamad,624
+displaced,Khartoum,River Nile,Abu Hamad,22973
+displaced,North Darfur,River Nile,Abu Hamad,1873
+displaced,North Kordofan,River Nile,Abu Hamad,755
+displaced,River Nile,River Nile,Abu Hamad,90
+displaced,Sennar,River Nile,Abu Hamad,110
+displaced,South Kordofan,River Nile,Abu Hamad,55
+displaced,West Darfur,River Nile,Abu Hamad,370
+displaced,White Nile,River Nile,Abu Hamad,50
+returned,River Nile,River Nile,Abu Hamad,180
+displaced,Gezira,River Nile,Ad Damar,85
+displaced,Central Darfur,River Nile,Ad Damar,103
+displaced,East Darfur,River Nile,Ad Damar,123
+displaced,Khartoum,River Nile,Ad Damar,37515
+displaced,North Darfur,River Nile,Ad Damar,1780
+displaced,North Kordofan,River Nile,Ad Damar,1490
+displaced,River Nile,River Nile,Ad Damar,1715
+displaced,Sennar,River Nile,Ad Damar,120
+displaced,South Darfur,River Nile,Ad Damar,35
+displaced,South Kordofan,River Nile,Ad Damar,55
+displaced,West Kordofan,River Nile,Ad Damar,125
+displaced,White Nile,River Nile,Ad Damar,15
+returned,River Nile,River Nile,Ad Damar,1205
+displaced,Khartoum,River Nile,Al Buhaira,1670
+displaced,North Kordofan,River Nile,Al Buhaira,10
+displaced,Gezira,River Nile,Al Matama,122
+displaced,Central Darfur,River Nile,Al Matama,35
+displaced,East Darfur,River Nile,Al Matama,5
+displaced,Khartoum,River Nile,Al Matama,24442
+displaced,North Darfur,River Nile,Al Matama,732
+displaced,North Kordofan,River Nile,Al Matama,451
+displaced,River Nile,River Nile,Al Matama,58
+displaced,South Kordofan,River Nile,Al Matama,385
+displaced,West Kordofan,River Nile,Al Matama,1009
+returned,River Nile,River Nile,Al Matama,28
+displaced,Gezira,River Nile,Atbara,1285
+displaced,Central Darfur,River Nile,Atbara,35
+displaced,Khartoum,River Nile,Atbara,47240
+displaced,North Darfur,River Nile,Atbara,4286
+displaced,North Kordofan,River Nile,Atbara,492
+displaced,Sennar,River Nile,Atbara,1620
+displaced,South Darfur,River Nile,Atbara,75
+displaced,South Kordofan,River Nile,Atbara,170
+displaced,Gezira,River Nile,Barbar,1431
+displaced,Blue Nile,River Nile,Barbar,35
+displaced,Khartoum,River Nile,Barbar,43440
+displaced,North Darfur,River Nile,Barbar,975
+displaced,North Kordofan,River Nile,Barbar,3068
+displaced,Sennar,River Nile,Barbar,1472
+displaced,South Kordofan,River Nile,Barbar,54
+returned,River Nile,River Nile,Barbar,1470
+displaced,Gezira,River Nile,Shendi,767
+displaced,Central Darfur,River Nile,Shendi,95
+displaced,Khartoum,River Nile,Shendi,32067
+displaced,North Darfur,River Nile,Shendi,2485
+displaced,North Kordofan,River Nile,Shendi,3848
+displaced,River Nile,River Nile,Shendi,35
+displaced,Sennar,River Nile,Shendi,5
+displaced,South Darfur,River Nile,Shendi,465
+displaced,South Kordofan,River Nile,Shendi,1702
+displaced,West Darfur,River Nile,Shendi,404
+displaced,West Kordofan,River Nile,Shendi,116
+displaced,White Nile,River Nile,Shendi,70
+returned,Northern,River Nile,Shendi,5
+returned,Red Sea,River Nile,Shendi,5
+returned,River Nile,River Nile,Shendi,44945
+returned,Abroad,River Nile,Shendi,50
+displaced,Gezira,Sennar,Abu Hujar,12
+displaced,Blue Nile,Sennar,Abu Hujar,43
+displaced,East Darfur,Sennar,Abu Hujar,15
+displaced,Khartoum,Sennar,Abu Hujar,362
+displaced,North Darfur,Sennar,Abu Hujar,25
+displaced,North Kordofan,Sennar,Abu Hujar,61
+displaced,Sennar,Sennar,Abu Hujar,957
+displaced,South Darfur,Sennar,Abu Hujar,25
+returned,Gezira,Sennar,Abu Hujar,71
+returned,Blue Nile,Sennar,Abu Hujar,3323
+returned,Gedaref,Sennar,Abu Hujar,2822
+returned,Kassala,Sennar,Abu Hujar,1958
+returned,Northern,Sennar,Abu Hujar,1264
+returned,Red Sea,Sennar,Abu Hujar,1399
+returned,River Nile,Sennar,Abu Hujar,1128
+returned,White Nile,Sennar,Abu Hujar,2286
+returned,Abroad,Sennar,Abu Hujar,132
+displaced,Gezira,Sennar,Ad Dali,24
+displaced,Blue Nile,Sennar,Ad Dali,109
+displaced,Gedaref,Sennar,Ad Dali,12
+displaced,Khartoum,Sennar,Ad Dali,116
+displaced,North Kordofan,Sennar,Ad Dali,23
+displaced,Sennar,Sennar,Ad Dali,3
+displaced,South Darfur,Sennar,Ad Dali,18
+displaced,West Kordofan,Sennar,Ad Dali,13
+displaced,White Nile,Sennar,Ad Dali,28
+returned,Gezira,Sennar,Ad Dali,13
+returned,Blue Nile,Sennar,Ad Dali,1425
+returned,Gedaref,Sennar,Ad Dali,564
+returned,Kassala,Sennar,Ad Dali,42
+returned,Northern,Sennar,Ad Dali,51
+returned,Red Sea,Sennar,Ad Dali,87
+returned,River Nile,Sennar,Ad Dali,84
+returned,Sennar,Sennar,Ad Dali,2589
+returned,White Nile,Sennar,Ad Dali,8596
+returned,Abroad,Sennar,Ad Dali,188
+displaced,Gezira,Sennar,Ad Dinder,12
+displaced,Blue Nile,Sennar,Ad Dinder,401
+displaced,Khartoum,Sennar,Ad Dinder,423
+displaced,North Kordofan,Sennar,Ad Dinder,76
+displaced,South Kordofan,Sennar,Ad Dinder,20
+displaced,West Kordofan,Sennar,Ad Dinder,10
+returned,Blue Nile,Sennar,Ad Dinder,828
+returned,Gedaref,Sennar,Ad Dinder,19197
+returned,Kassala,Sennar,Ad Dinder,6727
+returned,Khartoum,Sennar,Ad Dinder,3185
+returned,Northern,Sennar,Ad Dinder,5281
+returned,Red Sea,Sennar,Ad Dinder,5643
+returned,River Nile,Sennar,Ad Dinder,4004
+returned,Sennar,Sennar,Ad Dinder,1166
+returned,Abroad,Sennar,Ad Dinder,1009
+displaced,Gezira,Sennar,As Suki,87
+displaced,Blue Nile,Sennar,As Suki,1191
+displaced,Khartoum,Sennar,As Suki,2188
+displaced,North Darfur,Sennar,As Suki,553
+displaced,North Kordofan,Sennar,As Suki,89
+displaced,Sennar,Sennar,As Suki,423
+displaced,South Darfur,Sennar,As Suki,10
+displaced,South Kordofan,Sennar,As Suki,225
+displaced,West Kordofan,Sennar,As Suki,5
+displaced,White Nile,Sennar,As Suki,25
+returned,Blue Nile,Sennar,As Suki,5460
+returned,Gedaref,Sennar,As Suki,32462
+returned,Kassala,Sennar,As Suki,37620
+returned,Khartoum,Sennar,As Suki,13386
+returned,Northern,Sennar,As Suki,1456
+returned,Red Sea,Sennar,As Suki,5637
+returned,River Nile,Sennar,As Suki,4491
+returned,Sennar,Sennar,As Suki,3329
+returned,White Nile,Sennar,As Suki,586
+returned,Abroad,Sennar,As Suki,682
+displaced,Gezira,Sennar,Sennar,493
+displaced,Khartoum,Sennar,Sennar,2235
+displaced,North Kordofan,Sennar,Sennar,114
+displaced,Sennar,Sennar,Sennar,24
+displaced,South Darfur,Sennar,Sennar,5
+displaced,West Kordofan,Sennar,Sennar,10
+returned,Gezira,Sennar,Sennar,748
+returned,Blue Nile,Sennar,Sennar,6907
+returned,Gedaref,Sennar,Sennar,7976
+returned,Kassala,Sennar,Sennar,7909
+returned,Khartoum,Sennar,Sennar,2370
+returned,Northern,Sennar,Sennar,1987
+returned,Red Sea,Sennar,Sennar,1622
+returned,River Nile,Sennar,Sennar,1787
+returned,Sennar,Sennar,Sennar,139
+returned,White Nile,Sennar,Sennar,3315
+returned,Abroad,Sennar,Sennar,1080
+displaced,Gezira,Sennar,Sharg Sennar,180
+displaced,Khartoum,Sennar,Sharg Sennar,805
+displaced,Sennar,Sennar,Sharg Sennar,5
+returned,Blue Nile,Sennar,Sharg Sennar,391
+returned,Gedaref,Sennar,Sharg Sennar,3376
+returned,Kassala,Sennar,Sharg Sennar,1701
+returned,Khartoum,Sennar,Sharg Sennar,71
+returned,Northern,Sennar,Sharg Sennar,131
+returned,Red Sea,Sennar,Sharg Sennar,2074
+returned,River Nile,Sennar,Sharg Sennar,121
+returned,Sennar,Sennar,Sharg Sennar,25
+returned,White Nile,Sennar,Sharg Sennar,31
+returned,Abroad,Sennar,Sharg Sennar,189
+displaced,Gezira,Sennar,Sinja,166
+displaced,Blue Nile,Sennar,Sinja,463
+displaced,Central Darfur,Sennar,Sinja,10
+displaced,Khartoum,Sennar,Sinja,5869
+displaced,North Darfur,Sennar,Sinja,10
+displaced,North Kordofan,Sennar,Sinja,28
+displaced,Sennar,Sennar,Sinja,7
+displaced,South Darfur,Sennar,Sinja,20
+displaced,South Kordofan,Sennar,Sinja,10
+displaced,West Darfur,Sennar,Sinja,10
+returned,Blue Nile,Sennar,Sinja,2073
+returned,Central Darfur,Sennar,Sinja,100
+returned,Gedaref,Sennar,Sinja,20734
+returned,Kassala,Sennar,Sinja,6416
+returned,Khartoum,Sennar,Sinja,1139
+returned,North Darfur,Sennar,Sinja,125
+returned,Northern,Sennar,Sinja,601
+returned,Red Sea,Sennar,Sinja,5790
+returned,River Nile,Sennar,Sinja,1070
+returned,Sennar,Sennar,Sinja,5
+returned,West Darfur,Sennar,Sinja,27
+returned,West Kordofan,Sennar,Sinja,120
+returned,White Nile,Sennar,Sinja,471
+returned,Abroad,Sennar,Sinja,341
+displaced,East Darfur,South Darfur,Al Radoum,92
+displaced,North Darfur,South Darfur,Al Radoum,278
+displaced,North Kordofan,South Darfur,Al Radoum,42
+displaced,South Darfur,South Darfur,Al Radoum,41661
+returned,South Darfur,South Darfur,Al Radoum,2076
+returned,Abroad,South Darfur,Al Radoum,1453
+displaced,North Darfur,South Darfur,Al Wihda,5509
+displaced,South Darfur,South Darfur,Al Wihda,3922
+displaced,South Kordofan,South Darfur,Al Wihda,50
+returned,North Darfur,South Darfur,Al Wihda,466
+returned,South Darfur,South Darfur,Al Wihda,345
+displaced,Central Darfur,South Darfur,As Salam - SD,1025
+displaced,North Darfur,South Darfur,As Salam - SD,47
+displaced,South Darfur,South Darfur,As Salam - SD,19051
+returned,South Darfur,South Darfur,As Salam - SD,2875
+displaced,Central Darfur,South Darfur,As Sunta,750
+displaced,East Darfur,South Darfur,As Sunta,900
+displaced,Khartoum,South Darfur,As Sunta,1700
+displaced,North Darfur,South Darfur,As Sunta,721
+displaced,South Darfur,South Darfur,As Sunta,62592
+displaced,South Kordofan,South Darfur,As Sunta,8
+displaced,West Darfur,South Darfur,As Sunta,500
+returned,South Darfur,South Darfur,As Sunta,17988
+displaced,Central Darfur,South Darfur,Beliel,1326
+displaced,East Darfur,South Darfur,Beliel,2111
+displaced,North Darfur,South Darfur,Beliel,297
+displaced,South Darfur,South Darfur,Beliel,459537
+displaced,South Kordofan,South Darfur,Beliel,20
+displaced,West Darfur,South Darfur,Beliel,1445
+displaced,West Kordofan,South Darfur,Beliel,47
+returned,South Darfur,South Darfur,Beliel,4950
+displaced,Gezira,South Darfur,Buram,60
+displaced,Central Darfur,South Darfur,Buram,2100
+displaced,East Darfur,South Darfur,Buram,800
+displaced,Khartoum,South Darfur,Buram,9332
+displaced,North Darfur,South Darfur,Buram,5070
+displaced,South Darfur,South Darfur,Buram,127979
+displaced,South Kordofan,South Darfur,Buram,60
+displaced,West Darfur,South Darfur,Buram,3000
+displaced,West Kordofan,South Darfur,Buram,66
+returned,East Darfur,South Darfur,Buram,606
+returned,South Darfur,South Darfur,Buram,19705
+returned,Abroad,South Darfur,Buram,50
+displaced,Gezira,South Darfur,Damso,40
+displaced,Blue Nile,South Darfur,Damso,113
+displaced,East Darfur,South Darfur,Damso,993
+displaced,Khartoum,South Darfur,Damso,145
+displaced,North Darfur,South Darfur,Damso,44
+displaced,South Darfur,South Darfur,Damso,7036
+displaced,South Kordofan,South Darfur,Damso,51
+displaced,West Kordofan,South Darfur,Damso,21
+displaced,Central Darfur,South Darfur,Ed Al Fursan,2204
+displaced,Khartoum,South Darfur,Ed Al Fursan,1351
+displaced,North Darfur,South Darfur,Ed Al Fursan,968
+displaced,South Darfur,South Darfur,Ed Al Fursan,23488
+displaced,West Darfur,South Darfur,Ed Al Fursan,250
+displaced,East Darfur,South Darfur,Gereida,11628
+displaced,North Darfur,South Darfur,Gereida,175
+displaced,South Darfur,South Darfur,Gereida,136577
+displaced,West Darfur,South Darfur,Gereida,40
+returned,South Darfur,South Darfur,Gereida,12711
+displaced,Central Darfur,South Darfur,Kas,1971
+displaced,Khartoum,South Darfur,Kas,5
+displaced,North Darfur,South Darfur,Kas,858
+displaced,North Kordofan,South Darfur,Kas,71
+displaced,South Darfur,South Darfur,Kas,132035
+displaced,West Darfur,South Darfur,Kas,15
+displaced,West Kordofan,South Darfur,Kas,20
+displaced,White Nile,South Darfur,Kas,12
+returned,Central Darfur,South Darfur,Kas,21
+returned,South Darfur,South Darfur,Kas,2691
+returned,West Darfur,South Darfur,Kas,15
+displaced,Khartoum,South Darfur,Kateila,3520
+displaced,North Darfur,South Darfur,Kateila,1502
+displaced,South Darfur,South Darfur,Kateila,33045
+returned,South Darfur,South Darfur,Kateila,861
+displaced,Central Darfur,South Darfur,Kubum,3760
+displaced,North Darfur,South Darfur,Kubum,58
+displaced,North Kordofan,South Darfur,Kubum,15
+displaced,South Darfur,South Darfur,Kubum,5328
+returned,South Darfur,South Darfur,Kubum,104
+displaced,Blue Nile,South Darfur,Mershing,2
+displaced,Central Darfur,South Darfur,Mershing,28
+displaced,North Darfur,South Darfur,Mershing,7991
+displaced,South Darfur,South Darfur,Mershing,73723
+returned,South Darfur,South Darfur,Mershing,1995
+returned,Abroad,South Darfur,Mershing,20
+displaced,North Darfur,South Darfur,Nitega,1188
+displaced,North Kordofan,South Darfur,Nitega,14
+displaced,South Darfur,South Darfur,Nitega,28313
+displaced,East Darfur,South Darfur,Nyala Janoub,778
+displaced,North Darfur,South Darfur,Nyala Janoub,1901
+displaced,North Kordofan,South Darfur,Nyala Janoub,10
+displaced,South Darfur,South Darfur,Nyala Janoub,74424
+displaced,West Darfur,South Darfur,Nyala Janoub,175
+returned,East Darfur,South Darfur,Nyala Janoub,222
+returned,North Darfur,South Darfur,Nyala Janoub,535
+returned,South Darfur,South Darfur,Nyala Janoub,26548
+returned,Abroad,South Darfur,Nyala Janoub,13
+displaced,Blue Nile,South Darfur,Nyala Shimal,10
+displaced,North Darfur,South Darfur,Nyala Shimal,5334
+displaced,North Kordofan,South Darfur,Nyala Shimal,14
+displaced,South Darfur,South Darfur,Nyala Shimal,321362
+displaced,West Darfur,South Darfur,Nyala Shimal,9833
+returned,East Darfur,South Darfur,Nyala Shimal,144
+returned,North Darfur,South Darfur,Nyala Shimal,100
+returned,South Darfur,South Darfur,Nyala Shimal,10950
+displaced,Central Darfur,South Darfur,Rehaid Albirdi,1308
+displaced,Khartoum,South Darfur,Rehaid Albirdi,252
+displaced,North Darfur,South Darfur,Rehaid Albirdi,186
+displaced,South Darfur,South Darfur,Rehaid Albirdi,29711
+displaced,Central Darfur,South Darfur,Sharg Aj Jabal,859
+displaced,North Darfur,South Darfur,Sharg Aj Jabal,10706
+displaced,South Darfur,South Darfur,Sharg Aj Jabal,36787
+returned,North Darfur,South Darfur,Sharg Aj Jabal,52
+returned,South Darfur,South Darfur,Sharg Aj Jabal,185
+displaced,Central Darfur,South Darfur,Shattaya,44
+displaced,Khartoum,South Darfur,Shattaya,585
+displaced,North Darfur,South Darfur,Shattaya,718
+displaced,South Darfur,South Darfur,Shattaya,2852
+displaced,Gezira,South Darfur,Tulus,75
+displaced,Blue Nile,South Darfur,Tulus,98
+displaced,Khartoum,South Darfur,Tulus,300
+displaced,North Darfur,South Darfur,Tulus,48
+displaced,North Kordofan,South Darfur,Tulus,30
+displaced,South Darfur,South Darfur,Tulus,21031
+displaced,West Kordofan,South Darfur,Tulus,77
+displaced,Blue Nile,South Darfur,Um Dafoug,28
+displaced,Central Darfur,South Darfur,Um Dafoug,79
+displaced,North Kordofan,South Darfur,Um Dafoug,21
+displaced,South Darfur,South Darfur,Um Dafoug,4968
+displaced,West Darfur,South Darfur,Um Dafoug,50
+returned,South Darfur,South Darfur,Um Dafoug,719
+returned,Abroad,South Darfur,Um Dafoug,692
+displaced,Gezira,South Kordofan,Abassiya,890
+displaced,Blue Nile,South Kordofan,Abassiya,422
+displaced,East Darfur,South Kordofan,Abassiya,15
+displaced,Khartoum,South Kordofan,Abassiya,11153
+displaced,North Kordofan,South Kordofan,Abassiya,70
+displaced,South Darfur,South Kordofan,Abassiya,60
+displaced,South Kordofan,South Kordofan,Abassiya,31125
+displaced,Gezira,South Kordofan,Abu Jubayhah,220
+displaced,Blue Nile,South Kordofan,Abu Jubayhah,55
+displaced,Khartoum,South Kordofan,Abu Jubayhah,7551
+displaced,North Darfur,South Kordofan,Abu Jubayhah,20
+displaced,North Kordofan,South Kordofan,Abu Jubayhah,1425
+displaced,Sennar,South Kordofan,Abu Jubayhah,90
+displaced,South Kordofan,South Kordofan,Abu Jubayhah,48634
+displaced,West Kordofan,South Kordofan,Abu Jubayhah,135
+displaced,Khartoum,South Kordofan,Abu Kershola,2899
+displaced,North Kordofan,South Kordofan,Abu Kershola,2167
+displaced,South Kordofan,South Kordofan,Abu Kershola,12413
+displaced,Gezira,South Kordofan,Al Leri,75
+displaced,Blue Nile,South Kordofan,Al Leri,5
+displaced,Khartoum,South Kordofan,Al Leri,2054
+displaced,North Kordofan,South Kordofan,Al Leri,460
+displaced,South Kordofan,South Kordofan,Al Leri,11847
+displaced,West Kordofan,South Kordofan,Al Leri,90
+displaced,Khartoum,South Kordofan,Al Quoz,155
+displaced,South Kordofan,South Kordofan,Al Quoz,12140
+displaced,West Kordofan,South Kordofan,Al Quoz,125
+displaced,Gezira,South Kordofan,Ar Rashad,35
+displaced,Khartoum,South Kordofan,Ar Rashad,1305
+displaced,North Darfur,South Kordofan,Ar Rashad,5
+displaced,North Kordofan,South Kordofan,Ar Rashad,85
+displaced,South Kordofan,South Kordofan,Ar Rashad,19212
+displaced,West Kordofan,South Kordofan,Ar Rashad,30
+displaced,South Kordofan,South Kordofan,Ar Reif Ash Shargi,12105
+displaced,West Kordofan,South Kordofan,Ar Reif Ash Shargi,45
+displaced,Gezira,South Kordofan,At Tadamon - SK,25
+displaced,Central Darfur,South Kordofan,At Tadamon - SK,282
+displaced,Khartoum,South Kordofan,At Tadamon - SK,364
+displaced,North Kordofan,South Kordofan,At Tadamon - SK,235
+displaced,South Darfur,South Kordofan,At Tadamon - SK,250
+displaced,South Kordofan,South Kordofan,At Tadamon - SK,345
+displaced,White Nile,South Kordofan,At Tadamon - SK,30
+displaced,Khartoum,South Kordofan,Delami,205
+displaced,North Kordofan,South Kordofan,Delami,40
+displaced,South Kordofan,South Kordofan,Delami,7921
+displaced,Khartoum,South Kordofan,Dilling,660
+displaced,North Kordofan,South Kordofan,Dilling,20
+displaced,South Kordofan,South Kordofan,Dilling,28657
+displaced,West Kordofan,South Kordofan,Dilling,5120
+displaced,Khartoum,South Kordofan,Ghadeer,255
+displaced,North Kordofan,South Kordofan,Ghadeer,55
+displaced,South Kordofan,South Kordofan,Ghadeer,12358
+displaced,West Kordofan,South Kordofan,Ghadeer,15
+displaced,Khartoum,South Kordofan,Habila - SK,525
+displaced,North Kordofan,South Kordofan,Habila - SK,200
+displaced,South Kordofan,South Kordofan,Habila - SK,13495
+displaced,West Kordofan,South Kordofan,Habila - SK,180
+displaced,Khartoum,South Kordofan,Kadugli,380
+displaced,South Kordofan,South Kordofan,Kadugli,70204
+displaced,West Kordofan,South Kordofan,Kadugli,6387
+displaced,Gezira,South Kordofan,Talawdi,290
+displaced,Khartoum,South Kordofan,Talawdi,2375
+displaced,North Darfur,South Kordofan,Talawdi,75
+displaced,North Kordofan,South Kordofan,Talawdi,310
+displaced,South Darfur,South Kordofan,Talawdi,10
+displaced,South Kordofan,South Kordofan,Talawdi,12789
+displaced,West Kordofan,South Kordofan,Talawdi,100
+displaced,White Nile,South Kordofan,Talawdi,10
+displaced,Gezira,West Darfur,Ag Geneina,1075
+displaced,Blue Nile,West Darfur,Ag Geneina,10
+displaced,Central Darfur,West Darfur,Ag Geneina,2840
+displaced,East Darfur,West Darfur,Ag Geneina,2675
+displaced,Gedaref,West Darfur,Ag Geneina,40
+displaced,Khartoum,West Darfur,Ag Geneina,39840
+displaced,North Darfur,West Darfur,Ag Geneina,17690
+displaced,North Kordofan,West Darfur,Ag Geneina,1225
+displaced,Sennar,West Darfur,Ag Geneina,145
+displaced,South Darfur,West Darfur,Ag Geneina,10390
+displaced,South Kordofan,West Darfur,Ag Geneina,140
+displaced,West Darfur,West Darfur,Ag Geneina,51720
+displaced,West Kordofan,West Darfur,Ag Geneina,505
+displaced,White Nile,West Darfur,Ag Geneina,85
+returned,Khartoum,West Darfur,Ag Geneina,25
+returned,West Darfur,West Darfur,Ag Geneina,225
+returned,Abroad,West Darfur,Ag Geneina,8945
+displaced,Gezira,West Darfur,Beida,525
+displaced,Khartoum,West Darfur,Beida,1405
+displaced,North Darfur,West Darfur,Beida,35
+displaced,North Kordofan,West Darfur,Beida,20
+displaced,Sennar,West Darfur,Beida,15
+displaced,South Darfur,West Darfur,Beida,480
+displaced,West Darfur,West Darfur,Beida,2150
+displaced,White Nile,West Darfur,Beida,35
+returned,Abroad,West Darfur,Beida,2135
+displaced,Gezira,West Darfur,Foro Baranga,525
+displaced,Central Darfur,West Darfur,Foro Baranga,6940
+displaced,East Darfur,West Darfur,Foro Baranga,290
+displaced,Khartoum,West Darfur,Foro Baranga,3700
+displaced,North Darfur,West Darfur,Foro Baranga,410
+displaced,South Darfur,West Darfur,Foro Baranga,2710
+displaced,West Darfur,West Darfur,Foro Baranga,11425
+returned,Central Darfur,West Darfur,Foro Baranga,25
+returned,Abroad,West Darfur,Foro Baranga,2025
+displaced,Central Darfur,West Darfur,Habila - WD,405
+displaced,Khartoum,West Darfur,Habila - WD,430
+displaced,North Darfur,West Darfur,Habila - WD,85
+displaced,North Kordofan,West Darfur,Habila - WD,65
+displaced,South Darfur,West Darfur,Habila - WD,655
+displaced,West Darfur,West Darfur,Habila - WD,25760
+displaced,West Kordofan,West Darfur,Habila - WD,40
+returned,South Darfur,West Darfur,Habila - WD,10
+returned,West Darfur,West Darfur,Habila - WD,55
+returned,Abroad,West Darfur,Habila - WD,2885
+displaced,Gezira,West Darfur,Jebel Moon,195
+displaced,Central Darfur,West Darfur,Jebel Moon,175
+displaced,East Darfur,West Darfur,Jebel Moon,90
+displaced,Khartoum,West Darfur,Jebel Moon,835
+displaced,North Darfur,West Darfur,Jebel Moon,860
+displaced,North Kordofan,West Darfur,Jebel Moon,25
+displaced,South Darfur,West Darfur,Jebel Moon,535
+displaced,West Darfur,West Darfur,Jebel Moon,51865
+returned,West Darfur,West Darfur,Jebel Moon,75
+returned,Abroad,West Darfur,Jebel Moon,2760
+displaced,Gezira,West Darfur,Kereneik,135
+displaced,Central Darfur,West Darfur,Kereneik,10350
+displaced,Khartoum,West Darfur,Kereneik,1625
+displaced,North Darfur,West Darfur,Kereneik,2925
+displaced,North Kordofan,West Darfur,Kereneik,40
+displaced,South Darfur,West Darfur,Kereneik,1350
+displaced,South Kordofan,West Darfur,Kereneik,15
+displaced,West Darfur,West Darfur,Kereneik,51915
+displaced,West Kordofan,West Darfur,Kereneik,425
+returned,Central Darfur,West Darfur,Kereneik,345
+returned,North Darfur,West Darfur,Kereneik,60
+returned,West Darfur,West Darfur,Kereneik,50
+returned,Abroad,West Darfur,Kereneik,3890
+displaced,Central Darfur,West Darfur,Kulbus,40
+displaced,East Darfur,West Darfur,Kulbus,35
+displaced,Khartoum,West Darfur,Kulbus,215
+displaced,North Darfur,West Darfur,Kulbus,1180
+displaced,North Kordofan,West Darfur,Kulbus,115
+displaced,South Darfur,West Darfur,Kulbus,305
+displaced,West Darfur,West Darfur,Kulbus,25712
+returned,Abroad,West Darfur,Kulbus,3530
+displaced,Gezira,West Darfur,Sirba,10
+displaced,Khartoum,West Darfur,Sirba,330
+displaced,North Darfur,West Darfur,Sirba,85
+displaced,North Kordofan,West Darfur,Sirba,35
+displaced,South Darfur,West Darfur,Sirba,65
+displaced,West Darfur,West Darfur,Sirba,14560
+returned,West Darfur,West Darfur,Sirba,30
+returned,Abroad,West Darfur,Sirba,2075
+displaced,Gezira,West Kordofan,Abu Zabad,390
+displaced,Blue Nile,West Kordofan,Abu Zabad,200
+displaced,Central Darfur,West Kordofan,Abu Zabad,45
+displaced,Khartoum,West Kordofan,Abu Zabad,7777
+displaced,North Kordofan,West Kordofan,Abu Zabad,3210
+displaced,South Darfur,West Kordofan,Abu Zabad,225
+displaced,South Kordofan,West Kordofan,Abu Zabad,5022
+displaced,West Kordofan,West Kordofan,Abu Zabad,19431
+displaced,White Nile,West Kordofan,Abu Zabad,150
+displaced,Khartoum,West Kordofan,Abyei,3550
+displaced,South Darfur,West Kordofan,Abyei,130
+displaced,West Kordofan,West Kordofan,Abyei,18733
+displaced,Khartoum,West Kordofan,Al Dibab,8450
+displaced,West Kordofan,West Kordofan,Al Dibab,13601
+displaced,East Darfur,West Kordofan,Al Idia,9410
+displaced,Khartoum,West Kordofan,Al Idia,6344
+displaced,North Darfur,West Kordofan,Al Idia,567
+displaced,North Kordofan,West Kordofan,Al Idia,1040
+displaced,South Darfur,West Kordofan,Al Idia,90
+displaced,West Kordofan,West Kordofan,Al Idia,59154
+displaced,Khartoum,West Kordofan,Al Khiwai,55
+displaced,North Kordofan,West Kordofan,Al Khiwai,439
+displaced,South Kordofan,West Kordofan,Al Khiwai,40
+displaced,West Kordofan,West Kordofan,Al Khiwai,15045
+displaced,White Nile,West Kordofan,Al Khiwai,5
+displaced,Blue Nile,West Kordofan,Al Lagowa,35
+displaced,Khartoum,West Kordofan,Al Lagowa,1029
+displaced,North Kordofan,West Kordofan,Al Lagowa,746
+displaced,South Kordofan,West Kordofan,Al Lagowa,4233
+displaced,West Kordofan,West Kordofan,Al Lagowa,17645
+displaced,Central Darfur,West Kordofan,Al Meiram,420
+displaced,Khartoum,West Kordofan,Al Meiram,2810
+displaced,North Kordofan,West Kordofan,Al Meiram,5
+displaced,West Kordofan,West Kordofan,Al Meiram,8364
+displaced,Blue Nile,West Kordofan,An Nuhud,6
+displaced,Central Darfur,West Kordofan,An Nuhud,20
+displaced,Khartoum,West Kordofan,An Nuhud,14673
+displaced,North Darfur,West Kordofan,An Nuhud,301
+displaced,North Kordofan,West Kordofan,An Nuhud,1553
+displaced,South Darfur,West Kordofan,An Nuhud,35
+displaced,South Kordofan,West Kordofan,An Nuhud,324
+displaced,West Darfur,West Kordofan,An Nuhud,5
+displaced,West Kordofan,West Kordofan,An Nuhud,64854
+displaced,East Darfur,West Kordofan,As Salam - WK,64
+displaced,Khartoum,West Kordofan,As Salam - WK,9618
+displaced,North Kordofan,West Kordofan,As Salam - WK,30
+displaced,South Darfur,West Kordofan,As Salam - WK,25
+displaced,South Kordofan,West Kordofan,As Salam - WK,795
+displaced,West Kordofan,West Kordofan,As Salam - WK,27589
+displaced,Gezira,West Kordofan,As Sunut,35
+displaced,East Darfur,West Kordofan,As Sunut,5
+displaced,Khartoum,West Kordofan,As Sunut,1963
+displaced,North Kordofan,West Kordofan,As Sunut,1181
+displaced,South Kordofan,West Kordofan,As Sunut,715
+displaced,West Kordofan,West Kordofan,As Sunut,7398
+displaced,Central Darfur,West Kordofan,Babanusa,54
+displaced,East Darfur,West Kordofan,Babanusa,3055
+displaced,Khartoum,West Kordofan,Babanusa,764
+displaced,West Darfur,West Kordofan,Babanusa,51
+displaced,West Kordofan,West Kordofan,Babanusa,21462
+displaced,East Darfur,West Kordofan,Ghubaish,1725
+displaced,Khartoum,West Kordofan,Ghubaish,4677
+displaced,North Darfur,West Kordofan,Ghubaish,3373
+displaced,North Kordofan,West Kordofan,Ghubaish,819
+displaced,South Darfur,West Kordofan,Ghubaish,712
+displaced,West Kordofan,West Kordofan,Ghubaish,10847
+displaced,East Darfur,West Kordofan,Keilak,516
+displaced,Khartoum,West Kordofan,Keilak,645
+displaced,North Kordofan,West Kordofan,Keilak,160
+displaced,South Kordofan,West Kordofan,Keilak,4638
+displaced,West Kordofan,West Kordofan,Keilak,14179
+displaced,Khartoum,West Kordofan,Wad Bandah,3268
+displaced,North Darfur,West Kordofan,Wad Bandah,615
+displaced,North Kordofan,West Kordofan,Wad Bandah,195
+displaced,South Darfur,West Kordofan,Wad Bandah,5
+displaced,West Darfur,West Kordofan,Wad Bandah,5
+displaced,West Kordofan,West Kordofan,Wad Bandah,9669
+displaced,Blue Nile,White Nile,Ad Diwaim,175
+displaced,Central Darfur,White Nile,Ad Diwaim,165
+displaced,Khartoum,White Nile,Ad Diwaim,3280
+displaced,North Kordofan,White Nile,Ad Diwaim,5940
+displaced,South Darfur,White Nile,Ad Diwaim,30
+displaced,South Kordofan,White Nile,Ad Diwaim,190
+displaced,West Kordofan,White Nile,Ad Diwaim,10
+returned,Gezira,White Nile,Ad Diwaim,20
+returned,Kassala,White Nile,Ad Diwaim,30
+returned,Red Sea,White Nile,Ad Diwaim,25
+returned,White Nile,White Nile,Ad Diwaim,1640
+returned,Abroad,White Nile,Ad Diwaim,930
+displaced,Gezira,White Nile,Aj Jabalain,582
+displaced,Blue Nile,White Nile,Aj Jabalain,5780
+displaced,Central Darfur,White Nile,Aj Jabalain,183
+displaced,East Darfur,White Nile,Aj Jabalain,7
+displaced,Khartoum,White Nile,Aj Jabalain,31335
+displaced,North Darfur,White Nile,Aj Jabalain,266
+displaced,North Kordofan,White Nile,Aj Jabalain,1076
+displaced,Sennar,White Nile,Aj Jabalain,2669
+displaced,South Darfur,White Nile,Aj Jabalain,285
+displaced,South Kordofan,White Nile,Aj Jabalain,847
+displaced,West Darfur,White Nile,Aj Jabalain,15
+displaced,West Kordofan,White Nile,Aj Jabalain,1000
+displaced,White Nile,White Nile,Aj Jabalain,4256
+returned,River Nile,White Nile,Aj Jabalain,350
+returned,Sennar,White Nile,Aj Jabalain,250
+returned,West Kordofan,White Nile,Aj Jabalain,150
+returned,White Nile,White Nile,Aj Jabalain,41753
+returned,Abroad,White Nile,Aj Jabalain,36250
+displaced,Gezira,White Nile,Al Gitaina,45
+displaced,Blue Nile,White Nile,Al Gitaina,35
+displaced,Khartoum,White Nile,Al Gitaina,699
+displaced,North Kordofan,White Nile,Al Gitaina,895
+displaced,Sennar,White Nile,Al Gitaina,25
+displaced,White Nile,White Nile,Al Gitaina,50
+returned,Gezira,White Nile,Al Gitaina,7470
+returned,Gedaref,White Nile,Al Gitaina,890
+returned,Kassala,White Nile,Al Gitaina,50
+returned,Northern,White Nile,Al Gitaina,870
+returned,Red Sea,White Nile,Al Gitaina,1130
+returned,River Nile,White Nile,Al Gitaina,1070
+returned,White Nile,White Nile,Al Gitaina,44205
+returned,Abroad,White Nile,Al Gitaina,15012
+displaced,Blue Nile,White Nile,As Salam / Ar Rawat,220
+displaced,Central Darfur,White Nile,As Salam / Ar Rawat,80
+displaced,East Darfur,White Nile,As Salam / Ar Rawat,85
+displaced,Khartoum,White Nile,As Salam / Ar Rawat,725
+displaced,North Kordofan,White Nile,As Salam / Ar Rawat,310
+displaced,South Kordofan,White Nile,As Salam / Ar Rawat,1170
+returned,White Nile,White Nile,As Salam / Ar Rawat,20
+returned,Abroad,White Nile,As Salam / Ar Rawat,5692
+displaced,Gezira,White Nile,Guli,20
+displaced,Khartoum,White Nile,Guli,1169
+displaced,North Kordofan,White Nile,Guli,175
+displaced,Sennar,White Nile,Guli,5
+returned,Abroad,White Nile,Guli,120
+displaced,Gezira,White Nile,Kosti,160
+displaced,Blue Nile,White Nile,Kosti,75
+displaced,Central Darfur,White Nile,Kosti,1090
+displaced,East Darfur,White Nile,Kosti,523
+displaced,Khartoum,White Nile,Kosti,48905
+displaced,North Darfur,White Nile,Kosti,2895
+displaced,North Kordofan,White Nile,Kosti,31539
+displaced,Sennar,White Nile,Kosti,327
+displaced,South Darfur,White Nile,Kosti,144
+displaced,South Kordofan,White Nile,Kosti,11311
+displaced,West Darfur,White Nile,Kosti,40
+displaced,West Kordofan,White Nile,Kosti,340
+returned,Gedaref,White Nile,Kosti,25
+returned,Khartoum,White Nile,Kosti,25
+returned,Northern,White Nile,Kosti,7
+returned,Red Sea,White Nile,Kosti,20
+returned,Sennar,White Nile,Kosti,5
+returned,White Nile,White Nile,Kosti,5636
+returned,Abroad,White Nile,Kosti,4320
+displaced,Blue Nile,White Nile,Rabak,553
+displaced,Central Darfur,White Nile,Rabak,1121
+displaced,East Darfur,White Nile,Rabak,85
+displaced,Khartoum,White Nile,Rabak,24272
+displaced,North Darfur,White Nile,Rabak,1238
+displaced,North Kordofan,White Nile,Rabak,3838
+displaced,Sennar,White Nile,Rabak,110
+displaced,South Darfur,White Nile,Rabak,930
+displaced,South Kordofan,White Nile,Rabak,1039
+displaced,West Darfur,White Nile,Rabak,125
+displaced,West Kordofan,White Nile,Rabak,1939
+displaced,White Nile,White Nile,Rabak,2522
+returned,Gezira,White Nile,Rabak,725
+returned,Gedaref,White Nile,Rabak,120
+returned,Kassala,White Nile,Rabak,40
+returned,Khartoum,White Nile,Rabak,85
+returned,Sennar,White Nile,Rabak,29
+returned,White Nile,White Nile,Rabak,935
+returned,Abroad,White Nile,Rabak,826
+displaced,Gezira,White Nile,Tendalti,464
+displaced,Blue Nile,White Nile,Tendalti,3
+displaced,Central Darfur,White Nile,Tendalti,27
+displaced,East Darfur,White Nile,Tendalti,173
+displaced,Khartoum,White Nile,Tendalti,1962
+displaced,North Darfur,White Nile,Tendalti,750
+displaced,North Kordofan,White Nile,Tendalti,6281
+displaced,Sennar,White Nile,Tendalti,5
+displaced,South Darfur,White Nile,Tendalti,2460
+displaced,South Kordofan,White Nile,Tendalti,2132
+displaced,White Nile,White Nile,Tendalti,670
+returned,Gezira,White Nile,Tendalti,7
+returned,White Nile,White Nile,Tendalti,2120
+returned,Abroad,White Nile,Tendalti,266
+displaced,North Kordofan,White Nile,Um Rimta,2965
+returned,Gezira,White Nile,Um Rimta,10485
+returned,Kassala,White Nile,Um Rimta,30
+returned,North Kordofan,White Nile,Um Rimta,50
+returned,Northern,White Nile,Um Rimta,2210
+returned,Red Sea,White Nile,Um Rimta,150
+returned,River Nile,White Nile,Um Rimta,595
+returned,White Nile,White Nile,Um Rimta,30485
+returned,Abroad,White Nile,Um Rimta,18370
