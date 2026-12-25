@@ -1,0 +1,201 @@
+id,locality,lat,lon,stratum,ref_2022_23,confidence_2022_23,second_reading_2022_23,l8_2022_23,s2_2022_23,ref_2023_24,confidence_2023_24,second_reading_2023_24,l8_2023_24,s2_2023_24,ref_2024_25,confidence_2024_25,second_reading_2024_25,l8_2024_25,s2_2024_25
+V001,Jebel Awlia,15.404957,32.635146,lost,A,High,A,0.482,0.491,F,High,F,0.222,0.189,F,High,F,0.185,0.149
+V002,Bahri,15.844181,32.555919,kept,F,High,,0.331,0.387,F,High,,0.443,0.43,F,Low,,0.271,0.269
+V003,Sharg An Neel,15.339228,32.884941,lost,F,High,,0.197,0.367,F,High,,0.169,0.148,F,High,,0.15,0.142
+V004,Sharg An Neel,15.438556,32.740412,kept,A,Low,F,0.272,0.345,F,High,F,0.282,0.318,F,High,F,0.195,0.192
+V005,Bahri,16.121737,32.566528,kept,A,Low,,0.537,0.519,F,High,,0.397,0.345,F,High,,0.211,0.161
+V006,Karrari,15.861321,32.538136,kept,F,High,,0.263,0.333,A,High,,0.728,0.817,A,High,,0.799,0.783
+V007,Sharg An Neel,15.643545,32.587143,lost,A,High,,0.687,0.773,F,High,,0.257,0.224,F,High,,0.257,0.229
+V008,Bahri,15.874033,32.565194,kept,F,High,,0.194,0.3,A,High,,0.742,0.646,F,High,,0.175,0.244
+V009,Bahri,16.184172,32.596328,lost,A,High,,0.526,0.503,F,High,,0.168,0.168,F,High,,0.206,0.282
+V010,Bahri,16.044911,32.574174,kept,A,Low,,0.374,0.419,A,High,,0.469,0.437,F,High,,0.317,0.432
+V011,Jebel Awlia,15.401284,32.601603,lost,F,High,,0.192,0.313,F,High,,0.156,0.195,F,High,,0.143,0.156
+V012,Sharg An Neel,15.376325,32.97717,lost,A,High,,0.791,0.857,F,High,,0.184,0.158,F,High,,0.287,0.225
+V013,Karrari,16.070168,32.547006,kept,A,Low,,0.326,0.485,A,High,,0.558,0.555,F,High,,0.212,0.214
+V014,Sharg An Neel,15.396216,32.998602,lost,A,High,A,0.739,0.779,F,High,F,0.218,0.2,F,High,F,0.248,0.196
+V015,Jebel Awlia,15.307201,32.570111,lost,A,Low,,0.427,0.315,F,High,,0.143,0.13,F,High,,0.141,0.129
+V016,Um Bada,15.969574,31.955732,lost,A,High,,0.54,0.482,F,High,,0.137,0.128,F,Low,,0.222,0.215
+V017,Um Bada,15.759529,32.330195,kept,F,High,,0.404,0.471,F,High,,0.328,0.323,A,Low,,0.576,0.599
+V018,Sharg An Neel,15.624033,32.927698,not_active_before,N,High,F,0.154,0.12,N,High,F,0.141,0.123,N,High,F,0.205,0.171
+V019,Sharg An Neel,15.333833,32.981833,lost,A,High,,0.71,0.768,F,High,,0.214,0.163,F,High,,0.287,0.227
+V020,Jebel Awlia,15.232161,32.569333,not_active_before,F,High,,0.133,0.114,F,High,,0.176,0.165,F,High,,0.159,0.131
+V021,Sharg An Neel,15.647459,33.200136,not_active_before,F,High,F,0.163,0.145,F,High,F,0.172,0.149,F,High,F,0.232,0.181
+V022,Bahri,16.187777,32.590708,kept,A,High,,0.653,0.593,A,High,,0.805,0.787,A,High,,0.796,0.769
+V023,Sharg An Neel,15.353678,32.857913,kept,F,High,F,0.391,0.491,F,High,F,0.388,0.429,F,High,F,0.259,0.225
+V024,Sharg An Neel,15.313014,32.894271,kept,F,High,F,0.302,0.353,A,High,A,0.494,0.55,F,High,F,0.173,0.146
+V025,Um Durman,15.634297,32.488269,not_active_before,N,High,,0.23,0.121,N,High,,0.144,0.142,N,High,,0.11,0.085
+V026,Jebel Awlia,15.441205,32.691008,not_active_before,N,High,,0.136,0.115,N,High,,0.151,0.134,N,High,,0.139,0.118
+V027,Sharg An Neel,15.562304,32.659118,kept,A,High,,0.773,0.897,A,High,,0.777,0.842,F,High,,0.196,0.157
+V028,Jebel Awlia,15.244039,32.640081,lost,A,High,,0.398,0.394,F,High,,0.15,0.128,F,High,,0.144,0.12
+V029,Bahri,16.131713,32.582406,kept,A,Low,,0.472,0.443,A,Low,,0.464,0.426,A,High,,0.469,0.455
+V030,Um Durman,15.536605,32.465198,not_active_before,F,High,,-0.339,-0.24,F,High,,0.183,0.174,F,High,,0.182,0.151
+V031,Sharg An Neel,15.377217,32.924988,lost,A,High,,0.73,0.825,F,High,,0.192,0.162,F,High,,0.2,0.173
+V032,Um Durman,15.557837,32.299144,lost,A,High,,0.368,0.358,F,High,,0.227,0.2,F,High,,0.307,0.287
+V033,Bahri,15.961727,32.566874,kept,A,Low,,0.544,0.545,A,Low,,0.415,0.366,A,Low,,0.28,0.27
+V034,Bahri,15.790071,32.626062,kept,F,High,,0.414,0.373,A,Low,,0.476,0.47,F,High,,0.311,0.262
+V035,Sharg An Neel,15.31756,32.990219,lost,A,High,,0.83,0.888,F,High,,0.156,0.129,F,High,,0.242,0.207
+V036,Um Durman,15.346746,32.461958,lost,A,High,,0.285,0.44,F,High,,0.185,0.176,F,High,,0.175,0.17
+V037,Sharg An Neel,15.373613,33.010716,lost,A,High,,0.518,0.528,F,High,,0.179,0.15,F,High,,0.196,0.153
+V038,Um Durman,15.249123,32.468726,not_active_before,F,High,,0.274,0.281,A,Low,,0.466,0.497,A,Low,,0.502,0.447
+V039,Bahri,15.764632,32.558893,kept,A,High,,0.615,0.471,F,High,,0.214,0.23,F,High,,0.341,0.34
+V040,Khartoum,15.590952,32.50983,kept,A,Low,,0.365,0.424,A,High,,0.529,0.512,A,Low,,0.402,0.38
+V041,Um Durman,15.463292,32.430897,kept,F,High,,0.34,0.333,F,High,,0.333,0.331,F,High,,0.339,0.317
+V042,Um Bada,15.929874,32.18202,kept,A,High,,0.36,0.389,A,High,,0.336,0.412,A,High,,0.466,0.469
+V043,Jebel Awlia,15.465464,32.59682,lost,F,High,,0.533,0.462,F,High,,0.177,0.163,F,High,,0.186,0.162
+V044,Sharg An Neel,15.388976,32.94269,lost,A,High,A,0.745,0.788,F,High,F,0.209,0.174,F,High,F,0.273,0.223
+V045,Karrari,15.996955,32.552779,kept,F,High,,0.292,0.363,A,Low,,0.631,0.565,F,High,,0.39,0.384
+V046,Bahri,16.195025,32.599113,kept,A,High,A,0.727,0.557,A,High,A,0.679,0.444,F,High,F,0.236,0.3
+V047,Um Durman,15.284359,32.459323,kept,A,High,,0.547,0.449,A,High,,0.546,0.544,F,High,,0.18,0.152
+V048,Jebel Awlia,15.401303,32.612786,lost,A,High,A,0.511,0.586,F,High,F,0.157,0.124,F,High,F,0.143,0.116
+V049,Sharg An Neel,15.584167,32.792464,not_active_before,F,High,,0.235,0.178,F,High,,0.224,0.188,F,High,,0.194,0.166
+V050,Sharg An Neel,15.566914,32.723464,lost,A,High,A,0.716,0.798,F,High,F,0.163,0.132,F,High,F,0.177,0.143
+V051,Bahri,15.723006,32.539382,kept,A,Low,F,0.47,0.396,A,High,A,0.588,0.675,A,High,A,0.777,0.764
+V052,Sharg An Neel,15.579468,32.650696,lost,A,High,A,0.795,0.841,F,High,F,0.193,0.153,F,High,F,0.192,0.161
+V053,Sharg An Neel,15.338354,32.991149,lost,A,High,,0.756,0.815,F,High,,0.199,0.159,F,High,,0.26,0.206
+V054,Bahri,16.224892,32.617766,not_active_before,F,High,,0.261,0.28,F,High,,0.147,0.151,F,High,,0.141,0.134
+V055,Bahri,15.816151,32.553179,lost,A,High,,0.603,0.784,F,High,,0.17,0.137,F,High,,0.317,0.276
+V056,Sharg An Neel,15.390636,33.263256,not_active_before,F,High,,0.18,0.154,F,High,,0.185,0.157,F,High,,0.21,0.157
+V057,Bahri,15.755718,32.626125,not_active_before,A,Low,,0.357,0.283,F,High,,0.25,0.275,F,High,,0.322,0.326
+V058,Sharg An Neel,15.78277,33.977959,not_active_before,F,High,,0.145,0.122,F,High,,0.172,0.166,F,High,,0.176,0.145
+V059,Bahri,15.822585,32.608259,kept,A,High,,0.763,0.545,F,High,,0.165,0.386,F,High,,0.166,0.175
+V060,Sharg An Neel,15.425026,32.76839,not_active_before,F,High,F,0.158,0.13,F,High,F,0.154,0.135,F,High,F,0.145,0.126
+V061,Bahri,15.882217,32.589463,lost,F,High,,0.289,0.302,F,High,,0.167,0.141,F,High,,0.221,0.179
+V062,Sharg An Neel,15.482963,33.141242,not_active_before,F,High,,0.14,0.123,F,High,,0.151,0.132,F,High,,0.147,0.126
+V063,Karrari,15.915595,32.553894,kept,A,High,A,0.568,0.669,A,Low,A,0.429,0.431,A,High,A,0.529,0.577
+V064,Bahri,15.691467,32.59078,lost,A,High,,0.741,0.864,F,High,,0.167,0.137,F,High,,0.212,0.173
+V065,Um Bada,15.76144,32.364728,not_active_before,F,High,,0.247,0.192,F,High,,0.319,0.273,A,Low,,0.297,0.425
+V066,Sharg An Neel,15.456608,32.716154,kept,F,High,F,0.269,0.328,F,High,F,0.332,0.329,A,Low,A,0.455,0.406
+V067,Jebel Awlia,15.346268,32.684626,lost,A,High,A,0.535,0.512,F,High,F,0.269,0.255,F,High,F,0.202,0.174
+V068,Um Bada,15.758537,32.302194,kept,A,High,,0.302,0.387,A,Low,,0.29,0.41,A,High,,0.343,0.485
+V069,Bahri,16.233935,32.61962,kept,A,High,,0.361,0.428,F,High,,0.28,0.256,F,Low,,0.401,0.429
+V070,Sharg An Neel,15.307614,32.98463,lost,A,High,,0.832,0.871,F,High,,0.161,0.135,F,High,,0.269,0.209
+V071,Jebel Awlia,15.33799,32.597065,lost,A,High,A,0.358,0.624,F,High,F,0.18,0.151,F,High,F,0.179,0.138
+V072,Jebel Awlia,15.361323,32.51037,kept,F,High,,0.472,0.46,F,High,,0.202,0.227,A,Low,,0.527,0.485
+V073,Sharg An Neel,15.325696,33.009782,lost,A,High,,0.694,0.744,F,High,,0.212,0.176,F,High,,0.303,0.241
+V074,Jebel Awlia,15.368749,32.608187,lost,A,High,A,0.48,0.46,F,High,F,0.208,0.23,F,High,F,0.161,0.166
+V075,Sharg An Neel,15.307594,32.903588,kept,A,Low,,0.512,0.709,A,Low,,0.572,0.625,F,High,,0.172,0.15
+V076,Sharg An Neel,15.55327,32.663796,kept,A,High,A,0.629,0.566,A,High,A,0.577,0.534,F,High,F,0.17,0.138
+V077,Bahri,15.676976,32.576811,kept,A,High,,0.331,0.388,A,Low,,0.326,0.339,A,Low,,0.298,0.287
+V078,Sharg An Neel,15.750233,33.407471,not_active_before,N,High,,0.147,0.12,N,High,,0.15,0.118,N,High,,0.179,0.118
+V079,Bahri,15.799141,32.643786,lost,F,High,F,0.362,0.351,A,Low,F,0.227,0.297,F,High,F,0.228,0.196
+V080,Jebel Awlia,15.314633,32.690263,lost,A,High,A,0.426,0.379,F,High,F,0.187,0.156,F,High,F,0.162,0.134
+V081,Jebel Awlia,15.438327,32.588484,lost,A,High,,0.793,0.837,F,High,,0.153,0.132,F,High,,0.173,0.152
+V082,Jebel Awlia,15.265633,32.58044,not_active_before,F,High,,0.139,0.106,F,High,,0.152,0.122,F,High,,0.153,0.125
+V083,Sharg An Neel,15.948883,33.518128,not_active_before,N,High,,0.157,0.137,N,High,,0.157,0.138,N,High,,0.186,0.141
+V084,Sharg An Neel,15.399656,33.280041,not_active_before,N,High,,0.176,0.152,N,High,,0.19,0.157,N,High,,0.182,0.152
+V085,Sharg An Neel,16.00798,33.351909,not_active_before,N,High,N,0.146,0.13,N,High,N,0.166,0.137,N,High,N,0.161,0.132
+V086,Bahri,15.818843,32.543835,kept,A,High,,0.746,0.713,F,Low,,0.259,0.218,A,High,,0.51,0.426
+V087,Karrari,16.007803,32.552755,kept,F,Low,,0.55,0.61,A,Low,,0.687,0.75,A,Low,,0.513,0.531
+V088,Karrari,16.009617,32.555555,lost,A,Low,,0.497,0.511,F,Low,,0.278,0.265,F,Low,,0.281,0.273
+V089,Sharg An Neel,15.563243,32.682433,lost,F,High,F,0.252,0.408,F,High,F,0.164,0.163,F,High,F,0.193,0.175
+V090,Sharg An Neel,15.553272,32.664729,kept,A,High,A,0.821,0.815,A,High,A,0.624,0.555,F,High,F,0.165,0.131
+V091,Karrari,16.05389,32.544238,kept,A,High,,0.688,0.63,A,High,,0.449,0.689,F,High,,0.291,0.289
+V092,Sharg An Neel,15.483503,33.42559,not_active_before,F,High,,0.201,0.232,F,High,,0.169,0.14,F,High,,0.313,0.151
+V093,Khartoum,15.489991,32.667628,kept,F,Low,,0.615,0.321,F,Low,,0.365,0.22,A,High,,0.625,0.62
+V094,Um Bada,15.777609,32.330135,kept,A,Low,,0.297,0.343,F,High,,0.21,0.224,F,High,,0.274,0.315
+V095,Jebel Awlia,15.414769,32.561503,lost,A,Low,,0.419,0.41,F,High,,0.179,0.156,F,High,,0.187,0.15
+V096,Um Bada,15.774894,32.329211,not_active_before,F,High,,0.259,0.29,F,High,,0.274,0.253,F,Low,,0.373,0.406
+V097,Karrari,15.996051,32.552781,kept,A,Low,,0.434,0.582,A,Low,,0.646,0.643,F,High,,0.49,0.561
+V098,Karrari,16.021367,32.554594,kept,A,High,,0.723,0.555,A,High,,0.722,0.361,F,High,,0.453,0.171
+V099,Jebel Awlia,15.201536,32.633636,lost,F,Low,,0.436,0.415,F,High,,0.236,0.223,F,High,,0.182,0.162
+V100,Sharg An Neel,15.570514,32.710402,lost,A,Low,,0.501,0.539,F,High,,0.191,0.181,F,High,,0.202,0.186
+V101,Sharg An Neel,15.748641,33.268379,not_active_before,N,High,F,0.135,0.12,N,High,F,0.13,0.108,N,High,F,0.142,0.119
+V102,Karrari,15.885735,32.540882,kept,A,High,A,0.809,0.83,A,High,A,0.681,0.788,A,High,A,0.56,0.613
+V103,Um Bada,15.738912,32.39,kept,F,Low,,0.196,0.42,F,High,,0.188,0.246,F,High,,0.286,0.352
+V104,Sharg An Neel,15.337445,32.955747,lost,A,Low,,0.393,0.331,F,High,,0.215,0.195,F,High,,0.228,0.191
+V105,Khartoum,15.493606,32.66669,kept,F,Low,F,0.325,0.35,A,Low,A,0.369,0.422,A,Low,A,0.283,0.27
+V106,Bahri,15.804494,32.602692,lost,A,Low,,0.398,0.575,F,High,,0.162,0.145,F,High,,0.212,0.271
+V107,Bahri,15.872253,32.579208,not_active_before,F,Low,,0.4,0.284,F,High,,0.451,0.321,A,Low,,0.579,0.344
+V108,Sharg An Neel,15.639529,33.588247,not_active_before,N,High,N,0.15,0.134,N,High,N,0.153,0.124,N,High,N,0.159,0.125
+V109,Bahri,16.273689,32.607377,kept,A,High,,0.54,0.482,A,High,,0.343,0.638,A,High,,0.44,0.422
+V110,Jebel Awlia,15.350744,32.654805,lost,A,High,,0.417,0.412,F,High,,0.165,0.138,F,High,,0.149,0.122
+V111,Bahri,15.701503,32.643022,not_active_before,A,High,,0.295,0.29,F,Low,,0.269,0.268,F,High,,0.299,0.24
+V112,Sharg An Neel,15.461209,32.787926,lost,F,Low,,0.44,0.48,F,High,,0.302,0.24,F,High,,0.204,0.164
+V113,Bahri,15.798219,32.632583,lost,A,High,A,0.77,0.552,F,High,F,0.177,0.152,F,High,F,0.187,0.155
+V114,Jebel Awlia,15.288412,32.688439,lost,A,Low,,0.338,0.366,F,High,,0.178,0.16,F,High,,0.168,0.143
+V115,Jebel Awlia,15.396808,32.627705,lost,A,High,,0.648,0.758,F,High,,0.165,0.136,F,High,,0.16,0.133
+V116,Sharg An Neel,15.294956,32.978111,lost,A,High,A,0.782,0.849,F,High,F,0.153,0.126,F,High,F,0.212,0.165
+V117,Sharg An Neel,15.295846,32.917566,kept,F,Low,F,0.467,0.309,F,Low,F,0.544,0.338,F,Low,F,0.54,0.482
+V118,Khartoum,15.496324,32.670415,kept,F,Low,,0.549,0.532,F,Low,,0.58,0.566,F,Low,,0.529,0.439
+V119,Sharg An Neel,15.33564,32.97438,lost,F,Low,,0.678,0.378,F,High,,0.204,0.141,F,High,,0.18,0.181
+V120,Sharg An Neel,15.525439,33.164583,not_active_before,N,High,,0.15,0.135,N,High,,0.19,0.167,N,High,,0.168,0.147
+V121,Bahri,15.694271,32.643035,lost,A,High,,0.842,0.874,F,High,,0.22,0.202,F,High,,0.282,0.24
+V122,Sharg An Neel,15.477314,33.345404,not_active_before,N,High,,0.151,0.142,N,High,,0.158,0.135,N,High,,0.167,0.135
+V123,Sharg An Neel,15.580421,32.683339,kept,A,High,A,0.46,0.476,F,Low,F,0.178,0.313,F,High,F,0.179,0.149
+V124,Sharg An Neel,15.575581,33.491066,not_active_before,F,High,,0.176,0.152,F,High,,0.175,0.149,F,High,,0.165,0.136
+V125,Bahri,15.997006,32.578014,kept,A,High,,0.642,0.718,A,High,,0.588,0.528,F,High,,0.239,0.188
+V126,Sharg An Neel,15.462943,33.279194,not_active_before,F,High,,0.162,0.142,F,High,,0.168,0.144,F,High,,0.167,0.136
+V127,Sharg An Neel,15.377226,32.958534,lost,A,High,A,0.71,0.726,F,High,F,0.212,0.186,F,High,F,0.274,0.249
+V128,Um Bada,15.741522,32.354522,lost,A,Low,,0.419,0.442,F,Low,,0.246,0.226,F,High,,0.298,0.234
+V129,Bahri,15.825375,32.654012,lost,F,Low,,0.293,0.331,F,High,,0.21,0.196,F,High,,0.216,0.191
+V130,Jebel Awlia,15.274808,32.659587,lost,A,High,,0.446,0.506,F,High,,0.174,0.142,F,High,,0.17,0.132
+V131,Sharg An Neel,15.543364,32.689924,lost,A,Low,,0.328,0.383,F,High,,0.171,0.141,F,High,,0.179,0.142
+V132,Sharg An Neel,15.564295,32.811137,lost,F,Low,F,0.33,0.348,F,High,F,0.177,0.233,F,High,F,0.159,0.209
+V133,Um Durman,15.263582,32.465896,kept,A,High,,0.577,0.641,F,High,,0.218,0.226,A,High,,0.306,0.351
+V134,Bahri,15.922861,32.570695,kept,A,Low,,0.378,0.434,A,Low,,0.324,0.304,F,High,,0.287,0.231
+V135,Um Durman,15.29796,32.476054,lost,F,High,,0.259,0.376,F,High,,0.219,0.217,F,High,,0.27,0.255
+V136,Sharg An Neel,15.527286,33.09931,not_active_before,F,High,,0.14,0.129,F,High,,0.149,0.132,F,High,,0.239,0.189
+V137,Jebel Awlia,15.350637,32.591451,kept,F,Low,,0.59,0.522,F,High,,0.351,0.278,F,High,,0.429,0.308
+V138,Jebel Awlia,15.407555,32.570837,lost,A,High,,0.424,0.529,F,High,,0.174,0.169,F,High,,0.162,0.149
+V139,Jebel Awlia,15.350792,32.687415,lost,F,High,,0.296,0.371,F,High,,0.209,0.287,F,High,,0.181,0.194
+V140,Um Durman,15.268135,32.479854,not_active_before,F,Low,F,0.25,0.229,F,Low,F,0.274,0.306,F,Low,F,0.268,0.271
+V141,Um Bada,15.773884,32.295606,lost,A,High,,0.355,0.371,F,High,,0.23,0.201,F,High,,0.167,0.145
+V142,Sharg An Neel,15.833898,34.062243,not_active_before,N,High,,0.198,0.148,N,High,,0.169,0.156,N,High,,0.212,0.17
+V143,Sharg An Neel,15.332929,32.99115,lost,A,High,,0.798,0.81,F,High,,0.193,0.155,F,High,,0.29,0.228
+V144,Bahri,15.779076,32.548592,kept,A,High,,0.733,0.665,F,High,,0.303,0.295,A,High,,0.77,0.793
+V145,Jebel Awlia,15.335304,32.611976,lost,A,Low,,0.55,0.551,F,High,,0.191,0.187,F,High,,0.166,0.158
+V146,Sharg An Neel,15.561918,33.534867,not_active_before,N,High,,0.18,0.156,N,High,,0.173,0.145,N,High,,0.174,0.142
+V147,Sharg An Neel,15.273257,32.969731,kept,A,Low,A,0.506,0.306,F,Low,F,0.356,0.268,A,High,A,0.581,0.446
+V148,Jebel Awlia,15.348829,32.591455,kept,A,High,A,0.74,0.726,A,High,A,0.515,0.472,F,High,F,0.226,0.193
+V149,Sharg An Neel,15.466569,32.729191,lost,A,High,,0.766,0.868,F,High,,0.182,0.163,F,High,,0.205,0.179
+V150,Karrari,16.024023,32.528416,kept,A,High,A,0.622,0.741,F,Low,F,0.297,0.307,A,High,A,0.688,0.697
+V151,Sharg An Neel,15.632723,32.601159,lost,A,High,A,0.686,0.777,F,High,F,0.168,0.147,F,High,F,0.19,0.149
+V152,Jebel Awlia,15.299026,32.550567,lost,N,High,N,0.285,0.315,N,High,N,0.201,0.179,N,High,N,0.119,0.112
+V153,Sharg An Neel,15.400732,32.956665,kept,A,High,,0.51,0.691,A,High,,0.572,0.605,F,High,,0.205,0.157
+V154,Jebel Awlia,15.405868,32.638872,lost,A,High,,0.493,0.44,F,High,,0.204,0.161,F,High,,0.167,0.136
+V155,Sharg An Neel,15.440399,32.772101,lost,A,Low,,0.34,0.344,F,High,,0.242,0.256,F,High,,0.165,0.135
+V156,Sharg An Neel,15.592029,32.594708,kept,F,High,F,0.444,0.368,F,High,F,0.233,0.198,A,High,A,0.567,0.569
+V157,Sharg An Neel,15.572322,32.710399,lost,A,High,,0.74,0.729,F,High,,0.186,0.164,F,High,,0.211,0.187
+V158,Sharg An Neel,15.434064,32.765584,not_active_before,F,High,,0.17,0.145,F,High,,0.208,0.201,F,High,,0.178,0.137
+V159,Bahri,15.876791,32.58854,kept,A,High,,0.738,0.823,F,High,,0.196,0.168,F,Low,,0.459,0.429
+V160,Karrari,16.180516,32.575755,kept,A,High,,0.593,0.698,A,High,,0.698,0.71,A,High,,0.683,0.709
+V161,Karrari,15.688594,32.512397,kept,F,Low,F,0.366,0.412,F,Low,F,0.371,0.382,A,Low,A,0.451,0.46
+V162,Jebel Awlia,15.35526,32.652003,lost,A,Low,,0.518,0.49,F,High,,0.212,0.233,F,High,,0.178,0.15
+V163,Sharg An Neel,16.004761,34.227616,not_active_before,N,High,,0.142,0.132,N,High,,0.158,0.167,N,High,,0.167,0.139
+V164,Jebel Awlia,15.339031,32.681842,lost,A,High,A,0.489,0.47,F,High,F,0.228,0.188,F,High,F,0.164,0.129
+V165,Sharg An Neel,15.608734,33.609614,not_active_before,N,High,,0.164,0.135,N,High,,0.167,0.135,N,High,,0.171,0.139
+V166,Um Bada,16.518776,31.727026,lost,A,Low,,0.273,0.458,F,High,,0.118,0.113,F,High,,0.115,0.114
+V167,Bahri,15.690554,32.586115,lost,F,Low,,0.386,0.539,F,High,,0.149,0.13,F,High,,0.231,0.238
+V168,Sharg An Neel,15.372708,32.978103,lost,A,High,,0.764,0.808,F,High,,0.179,0.151,F,High,,0.221,0.168
+V169,Bahri,15.726644,32.549641,kept,A,High,,0.71,0.75,F,High,,0.165,0.147,F,High,,0.326,0.306
+V170,Sharg An Neel,15.336533,32.925003,lost,A,High,,0.796,0.878,F,High,,0.192,0.164,F,High,,0.206,0.181
+V171,Sharg An Neel,15.419679,33.139335,not_active_before,F,High,,0.168,0.143,F,High,,0.196,0.156,F,High,,0.184,0.141
+V172,Jebel Awlia,15.394945,32.596024,lost,A,Low,,0.458,0.42,F,High,,0.176,0.237,F,High,,0.182,0.214
+V173,Sharg An Neel,15.740656,33.07701,not_active_before,F,High,,0.151,0.124,F,High,,0.157,0.126,F,High,,0.219,0.171
+V174,Sharg An Neel,15.874868,34.000817,not_active_before,N,High,,0.17,0.147,N,High,,0.175,0.152,N,High,,0.193,0.156
+V175,Sharg An Neel,15.570144,33.496649,not_active_before,F,High,,0.155,0.135,F,High,,0.196,0.156,F,High,,0.208,0.147
+V176,Sharg An Neel,15.638441,33.174003,not_active_before,F,High,,0.152,0.146,F,High,,0.173,0.164,F,High,,0.151,0.14
+V177,Bahri,16.118113,32.562796,kept,A,High,,0.486,0.532,A,High,,0.606,0.683,F,Low,,0.514,0.435
+V178,Sharg An Neel,15.704313,33.29072,not_active_before,F,High,,0.146,0.13,F,High,,0.158,0.131,F,High,,0.168,0.132
+V179,Sharg An Neel,15.555119,32.691771,lost,A,High,,0.725,0.794,F,High,,0.169,0.144,F,High,,0.196,0.152
+V180,Bahri,15.723203,32.644851,not_active_before,F,High,,0.258,0.26,F,High,,0.306,0.299,F,High,,0.28,0.279
+V181,Sharg An Neel,15.639363,33.148813,not_active_before,F,High,F,0.171,0.146,F,High,F,0.168,0.149,F,High,F,0.171,0.141
+V182,Sharg An Neel,15.574071,32.668426,kept,F,High,,0.395,0.322,F,Low,,0.42,0.43,F,High,,0.221,0.173
+V183,Jebel Awlia,15.230501,32.655002,lost,A,High,,0.648,0.736,F,High,,0.145,0.126,F,High,,0.185,0.162
+V184,Um Bada,15.794602,32.273127,lost,A,Low,A,0.306,0.442,F,High,F,0.171,0.151,F,High,F,0.164,0.134
+V185,Sharg An Neel,15.322079,32.976245,lost,A,High,,0.701,0.808,F,High,,0.189,0.154,F,High,,0.231,0.19
+V186,Bahri,15.899458,32.624926,kept,A,High,A,0.599,0.6,A,High,A,0.44,0.374,F,High,F,0.194,0.172
+V187,Sharg An Neel,15.575006,32.689876,lost,A,High,,0.572,0.774,F,High,,0.264,0.178,F,High,,0.237,0.189
+V188,Sharg An Neel,15.654489,32.641238,not_active_before,F,High,,0.184,0.185,F,High,,0.179,0.163,F,High,,0.189,0.164
+V189,Jebel Awlia,15.387823,32.662199,not_active_before,F,High,,0.163,0.132,F,High,,0.178,0.151,F,High,,0.162,0.135
+V190,Sharg An Neel,15.383448,33.222246,not_active_before,N,High,,0.166,0.153,N,High,,0.167,0.155,N,High,,0.181,0.153
+V191,Um Durman,15.454239,32.426261,kept,F,Low,,0.322,0.345,F,High,,0.184,0.133,F,Low,,0.37,0.314
+V192,Khartoum,15.563106,32.598496,kept,A,Low,A,0.505,0.514,A,High,A,0.622,0.559,A,High,A,0.667,0.657
+V193,Um Durman,15.334025,32.435906,lost,F,Low,,0.45,0.347,F,Low,,0.3,0.27,F,High,,0.281,0.222
+V194,Jebel Awlia,15.384158,32.631455,lost,A,High,,0.615,0.723,F,High,,0.162,0.136,F,High,,0.155,0.129
+V195,Bahri,16.025054,32.590107,not_active_before,N,High,N,0.165,0.138,N,High,N,0.176,0.15,N,High,N,0.211,0.167
+V196,Bahri,15.996997,32.573341,kept,F,High,F,0.394,0.416,A,High,A,0.682,0.743,F,Low,F,0.34,0.31
+V197,Sharg An Neel,15.390683,32.780542,not_active_before,F,High,,0.263,0.193,F,High,,0.183,0.165,F,High,,0.18,0.154
+V198,Bahri,16.085573,32.564737,kept,A,Low,,0.58,0.667,A,Low,,0.588,0.619,A,High,,0.712,0.682
+V199,Karrari,16.105436,32.552537,kept,F,High,,0.332,0.411,F,High,,0.164,0.273,F,High,,0.271,0.354
+V200,Um Bada,15.781196,32.320788,kept,A,High,,0.467,0.485,A,High,,0.54,0.539,A,High,,0.587,0.621

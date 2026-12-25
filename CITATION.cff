@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+title: "Sudan: war, people and land. Data, code and interactive map of displacement from Khartoum State and satellite indices, 2013-2026"
+authors:
+  - family-names: Alkamel
+    given-names: Mohamed A.
+    orcid: "https://orcid.org/0009-0006-9050-8714"
+  - family-names: Ali
+    given-names: Ahmed M. A.
+  - family-names: Ahmed
+    given-names: Afrah I. A.
+    orcid: "https://orcid.org/0009-0004-2415-8109"
+  - family-names: Himatt
+    given-names: Sayed
+    orcid: "https://orcid.org/0000-0001-6302-4016"
+date-released: 2026-12-25
+license: MIT
+keywords: [Sudan, Khartoum, forced displacement, armed conflict, irrigated cropland, Landsat 8, remote sensing, flow map]

@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+analysis/fig/
+analysis/data/dtm_raw.json
