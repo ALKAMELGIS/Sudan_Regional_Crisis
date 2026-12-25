@@ -1,6 +1,7 @@
 # Sudan: war, people and land
 
-**Live site:** https://alkamelgis.github.io/Sudan_Regional_Crisis/
+**Live site:** https://alkamelgis.github.io/Sudan_Regional_Crisis/  
+**Data, code and geodatabase (Zenodo):** https://doi.org/10.5281/zenodo.25626844
 
 **People displaced from Khartoum State and the land they left, 2013–2026**
 Mohamed A. Alkamel, Ahmed M. A. Ali, Afrah I. A. Ahmed, Sayed Himatt
