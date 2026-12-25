@@ -12,7 +12,7 @@ War displaced **3.77 million** people from Khartoum State. By October 2026 **1,4
 |---|---|
 | [`/`](index.html) | Landing page |
 | [`/story/`](story/) | A guided story in fifteen steps |
-| [`/web/`](web/) | Interactive map: displacement and return between all 18 states (27 October 2026), flows from and to Khartoum by date, monthly vegetation, moisture, water, temperature and rain, night light, winter cropland, 200 checked points |
+| [`/web/`](web/) | Interactive map: displacement and return between all 18 states (27 October 2026), flows from and to Khartoum by date, monthly vegetation, moisture, water, temperature and rain, night light over Greater Khartoum (96 months and 12 other layers), winter cropland, 200 checked points |
 | [`/data/`](data/) | Tables and layers to download |
 | [`/paper/`](paper/) | Summary, answers, key figures, citation |
 
@@ -33,7 +33,7 @@ The site is static: plain JavaScript and Canvas, no build step and no external l
 Numbers of displaced people are field estimates of the IOM and count people inside Sudan only. Flow lines show direction, not routes. IOM records the state of origin, not the locality, so lines start at the centre of a state. The effects of fighting, displacement and shortages cannot be separated. There is no field validation: the 200 check points were read on Sentinel-2 images by an AI model (Claude, Anthropic). The manuscript is in preparation and not peer reviewed. Boundaries do not imply any opinion on their legal status.
 
 ## Sources
-IOM Displacement Tracking Matrix (https://dtm.iom.int/sudan); USGS Landsat 8; Copernicus Sentinel-2; CHIRPS v3.0; NASA Black Marble VNP46A2; Earth Observation Group; ESA WorldCover 2021; geoBoundaries; Natural Earth. Fonts: Source Serif 4, Source Sans 3, IBM Plex Sans Arabic, Noto Naskh Arabic (SIL OFL 1.1). The flow lines follow the idea of [Leaflet.Canvas-Flowmap-Layer](https://github.com/jwasilgeo/Leaflet.Canvas-Flowmap-Layer); the code here is independent.
+IOM Displacement Tracking Matrix (https://dtm.iom.int/sudan); USGS Landsat 8; Copernicus Sentinel-2; CHIRPS v3.0; NASA Black Marble VNP46A2; night light layers on the map from [Khartoum_Robust](https://github.com/ALKAMELGIS/Khartoum_Robust) (NASA GIBS, VIIRS); Earth Observation Group; ESA WorldCover 2021; geoBoundaries; Natural Earth. Fonts: Source Serif 4, Source Sans 3, IBM Plex Sans Arabic, Noto Naskh Arabic (SIL OFL 1.1). The flow lines follow the idea of [Leaflet.Canvas-Flowmap-Layer](https://github.com/jwasilgeo/Leaflet.Canvas-Flowmap-Layer); the code here is independent.
 
 ## Licence
 Code: MIT. Derived data and figures: CC BY 4.0. The terms of each original source apply to its data. Cite as in `CITATION.cff`.
